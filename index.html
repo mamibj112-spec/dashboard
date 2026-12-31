@@ -315,7 +315,7 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
     <div class="header-day">장 마감 기준</div>
   </div>
   <div class="header-right">
-    00:22 생성<br>
+    10:48 생성<br>
     <div style="display:flex;gap:4px;margin-top:5px;justify-content:flex-end;">
       <button class="update-btn" id="refreshBtn" onclick="doReload()">↻ 새로고침</button>
       <button class="update-btn" id="updBtn" onclick="triggerUpdate()">지금 업데이트</button>
@@ -341,19 +341,19 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
 <div id="tab-dom" class="tab-panel active">
 
   <div class="section">
-    <div class="us-fg-banner" style="background:rgba(120,113,108,0.1);border:1px solid #78716C;">
-  <div class="us-fg-big">😐</div>
+    <div class="us-fg-banner" style="background:rgba(96,165,250,.1);border:1px solid #60a5fa;">
+  <div class="us-fg-big">😨</div>
   <div class="us-fg-right">
-    <div class="us-fg-label" style="color:#78716C">미국 공포/탐욕 지수</div>
-    <div class="us-fg-score" style="color:#78716C">51 <span style="font-size:16px">중립</span></div>
-    <div class="us-fg-desc" style="color:#78716C">VIX 15.5 &nbsp;·&nbsp; S&amp;P RSI 52 &nbsp;·&nbsp; 나스닥 모멘텀 +0.29%</div>
+    <div class="us-fg-label" style="color:#60a5fa">미국 공포/탐욕 지수</div>
+    <div class="us-fg-score" style="color:#60a5fa">44 <span style="font-size:16px">공포</span></div>
+    <div class="us-fg-desc" style="color:#60a5fa">VIX 16.8 &nbsp;·&nbsp; S&amp;P RSI 48 &nbsp;·&nbsp; 나스닥 모멘텀 -0.72%</div>
   </div>
 </div>
     <div class="banner dn">
       <strong>📉 오늘 시황</strong><br>
       <span style="display:block;margin-bottom:4px;">코스피 &nbsp;<strong><span class="dn-txt">5,177.80</span></strong> &nbsp;<span class="dn-txt">▼ 60.64 (1.16%)</span></span>
       <span style="display:block;margin-bottom:6px;">코스닥 &nbsp;<strong><span class="up-txt">779.11</span></strong> &nbsp;<span class="up-txt">▲ 17.31 (2.27%)</span></span>
-      <span style="font-size:11.5px;opacity:.9;line-height:1.6">코스피 1.2% 하락 · 코스닥 상대 강세 · 브렌트유 5.0% 급락</span>
+      <span style="font-size:11.5px;opacity:.9;line-height:1.6">코스피 1.2% 하락 · 코스닥 상대 강세 · 브렌트유 3.9% 급락</span>
     </div>
   </div>
 
@@ -376,61 +376,94 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
     <div class="index-grid">
       <div class="idx-card" onclick="showMacroChart('nasdaq')" style="cursor:pointer">
         <div class="idx-name">나스닥 100</div>
-        <div class="idx-val"><span class="up-txt">27,836.47</span></div>
-        <div class="idx-chg"><span class="up-txt">▲ 80.70 (0.29%)</span></div>
+        <div class="idx-val"><span class="dn-txt">27,555.18</span></div>
+        <div class="idx-chg"><span class="dn-txt">▼ 200.59 (0.72%)</span></div>
       </div>
       <div class="idx-card" onclick="showMacroChart('sp500')" style="cursor:pointer">
         <div class="idx-name">S&amp;P 500</div>
-        <div class="idx-val"><span class="up-txt">7,397.15</span></div>
-        <div class="idx-chg"><span class="up-txt">▲ 3.75 (0.05%)</span></div>
+        <div class="idx-val"><span class="dn-txt">7,331.44</span></div>
+        <div class="idx-chg"><span class="dn-txt">▼ 61.96 (0.84%)</span></div>
       </div>
       <div class="idx-card" onclick="showMacroChart('vix')" style="cursor:pointer">
         <div class="idx-name">VIX <span style="font-size:9px;color:var(--t3);">공포지수</span></div>
-        <div class="idx-val">15.51</div>
-        <div class="idx-chg"><span class="dn-txt">▼ 0.04 (0.26%)</span></div>
+        <div class="idx-val">16.82</div>
+        <div class="idx-chg"><span class="up-txt">▲ 1.27 (8.17%)</span></div>
       </div>
       <div class="idx-card" onclick="showMacroChart('dow')" style="cursor:pointer">
         <div class="idx-name">다우존스</div>
-        <div class="idx-val"><span class="dn-txt">50,426.81</span></div>
-        <div class="idx-chg"><span class="dn-txt">▼ 29.13 (0.06%)</span></div>
+        <div class="idx-val"><span class="dn-txt">49,962.51</span></div>
+        <div class="idx-chg"><span class="dn-txt">▼ 493.43 (0.98%)</span></div>
       </div>
     </div>
     <div class="asset-group-label">🌐 글로벌 매크로</div>
     <div class="macro-grid">
       <div class="macro-card" onclick="showMacroChart('usdkrw')">
         <div class="macro-name">USD/KRW</div>
-        <div class="macro-val"><span class="up-txt">1,334.0원</span></div>
-        <div class="macro-chg"><span class="up-txt">▼ 3.1 (0.23%)</span></div>
+        <div class="macro-val"><span class="dn-txt">1,333.6원</span></div>
+        <div class="macro-chg"><span class="dn-txt">▲ 3.1 (0.23%)</span></div>
       </div>
       <div class="macro-card" onclick="showMacroChart('brent')">
         <div class="macro-name">브렌트유</div>
-        <div class="macro-val"><span class="dn-txt">$84.9</span></div>
-        <div class="macro-chg"><span class="dn-txt">▼ $4.46 (4.99%)</span></div>
+        <div class="macro-val"><span class="dn-txt">$85.9</span></div>
+        <div class="macro-chg"><span class="dn-txt">▼ $3.50 (3.92%)</span></div>
       </div>
       <div class="macro-card" onclick="showMacroChart('wti')">
         <div class="macro-name">WTI</div>
-        <div class="macro-val"><span class="dn-txt">$76.8</span></div>
-        <div class="macro-chg"><span class="dn-txt">▼ $2.08 (2.64%)</span></div>
+        <div class="macro-val"><span class="dn-txt">$77.7</span></div>
+        <div class="macro-chg"><span class="dn-txt">▼ $1.19 (1.51%)</span></div>
       </div>
       <div class="macro-card" onclick="showMacroChart('gold')">
         <div class="macro-name">금 선물</div>
-        <div class="macro-val"><span class="dn-txt">$3,562</span></div>
-        <div class="macro-chg"><span class="dn-txt">▼ $1.80 (0.05%)</span></div>
+        <div class="macro-val"><span class="dn-txt">$3,522</span></div>
+        <div class="macro-chg"><span class="dn-txt">▼ $42.60 (1.20%)</span></div>
       </div>
       <div class="macro-card" onclick="showMacroChart('dxy')">
         <div class="macro-name">달러 인덱스</div>
-        <div class="macro-val"><span class="dn-txt">106.86</span></div>
-        <div class="macro-chg"><span class="dn-txt">▲ 0.05 (0.04%)</span></div>
+        <div class="macro-val"><span class="dn-txt">106.98</span></div>
+        <div class="macro-chg"><span class="dn-txt">▲ 0.17 (0.16%)</span></div>
       </div>
       <div class="macro-card" onclick="showMacroChart('btc')">
         <div class="macro-name">🪙 비트코인</div>
-        <div class="macro-val"><span class="up-txt">$48,958</span></div>
-        <div class="macro-chg"><span class="up-txt">▲ 924.96 (1.93%)</span></div>
+        <div class="macro-val"><span class="up-txt">$50,730</span></div>
+        <div class="macro-chg"><span class="up-txt">▲ 2696.57 (5.61%)</span></div>
       </div>
     </div>
   </div>
 
-  
+  <div class="section">
+  <div class="story-wrap">
+    <div class="mkt-sec-head">
+      <span class="mkt-sec-icon">🇰🇷</span>
+      <span class="mkt-sec-title">시장 요약</span>
+      <span class="mkt-sec-num">01</span>
+    </div>
+    <div class="hashtag-row"><span class="hashtag-pill">#코스피하락</span><span class="hashtag-pill">#금리인상우려</span><span class="hashtag-pill">#뉴욕증시조정</span><span class="hashtag-pill">#환율상승</span><span class="hashtag-pill">#비트코인반등</span></div>
+    <div class="highlight-list"><div class="highlight-item">
+  <div class="highlight-dot">·</div>
+  <div>
+    <div class="highlight-title">미 연준 긴축 우려</div>
+    <div class="highlight-desc">추가 금리 인상 시사로 글로벌 증시 하락 압력</div>
+  </div>
+</div><div class="highlight-item">
+  <div class="highlight-dot">·</div>
+  <div>
+    <div class="highlight-title">코스피 5177선 후퇴</div>
+    <div class="highlight-desc">뉴욕증시 약세 여파로 코스피 1.16% 하락 마감</div>
+  </div>
+</div><div class="highlight-item">
+  <div class="highlight-dot">·</div>
+  <div>
+    <div class="highlight-title">트럼프 Fed 비판</div>
+    <div class="highlight-desc">트럼프의 연준 비판과 금리 인하 압박 지속 심화</div>
+  </div>
+</div></div>
+    <div class="story-text">미 연방준비제도의 추가 긴축 우려와 금리 인상 가능성이 부각되면서 뉴욕증시가 하락했고, 이는 국내 증시에도 악영향을 미쳐 코스피를 5,100선 대에서 하락시켰습니다. 반면 원·달러 환율은 상승 압력을 받았으며, 긴축 공포 속에서도 비트코인은 가파른 상승세를 보였습니다.</div>
+    <div class="story-block" style="margin-top:10px">
+      <div class="story-label" style="color: var(--blue);">🔭 향후 전망</div>
+      <div class="story-text">향후 글로벌 통화정책 방향성과 연준 위원들의 발언에 시장이 민감하게 반응할 것으로 보입니다. 지정학적 리스크와 AI 사이클 등 주요 변수들을 점검하며 보수적인 접근이 필요합니다.</div>
+    </div>
+  </div>
+</div>
 
   <div class="section">
     <div class="story-wrap">
@@ -473,7 +506,7 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
   
   <div class="asset-pct dn">-1.27%</div>
 </div></div>
-      <div class="story-text" style="margin-top:12px"></div>
+      <div class="story-text" style="margin-top:12px">미국 증시의 긴축 경계감과 다우지수 하락 등 글로벌 위험선호 심리가 위축되면서 코스피 대형주 중심의 차익실현 매물이 출회되어 지수 하락을 주도했습니다. 다만 코스닥은 개별 종목 장세 속에 반발 매수세가 유입되며 상대적으로 강한 상승 흐름을 기록했습니다.</div>
     </div>
   </div>
 
@@ -650,19 +683,8 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
 </div>
         </div>
       </div>
+      <div class="story-text" style="margin-top:12px">오늘 증시는 외국인과 기관의 매수세가 대형 제약·바이오주와 일부 방산·엔터주에 집중되는 양상을 보였습니다. 특히 셀트리온이 외국인과 기관의 동반 순매수 상위에 이름을 올리며 견조한 상승세를 기록했습니다 🧬 반면 일부 종목은 등락이 엇갈리며 차별화된 흐름을 나타냈습니다 📈</div>
       
-      <div style="margin-top:12px"><div class="ss-wrap">
-  <div class="ss-tone">거래 정체 및 투자심리 실종 장세</div>
-  <div class="ss-block">
-    <div class="ss-label">🔥 주도 테마</div>
-    <div class="ss-theme">거래대금 부재 속 스팩 및 원유 ETN 혼조세 📉</div>
-    <div class="ss-text">전체 상승 종목이 없는 극도로 부진한 거래 속에서 스팩(SPAC) 종목들과 원유 관련 ETN에만 일부 거래대금이 유입되었습니다.</div>
-  </div>
-  <div class="ss-block">
-    <div class="ss-label">💰 큰 돈의 흐름</div>
-    <div class="ss-text">삼성 블룸버그 레버리지 WTI원유선물 ETN에 74억 원의 거래대금이 집중되며 원유 상품 외에는 대부분의 종목이 거래 실종 상태를 보였습니다.</div>
-  </div>
-</div></div>
     </div>
   </div>
 
@@ -677,48 +699,42 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
       </div>
       <div class="news-item">
   <span class="news-badge nb-blue">국내</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123015636" target="_blank">개미들 버티길 잘했네…"8만원 주식이 11만원 됐다" 환호 [분석+]</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612312671i" target="_blank">초고수들, 2026년 증시 마지막날 삼전닉스 샀다</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-blue">국내</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123020496" target="_blank">ETF 순자산 413조원…하루 거래대금은 코스피의 72%</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612312591i" target="_blank">[오늘의 증권가 콜] 올해 마지막날 목표주가 올린 종목들은?</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-blue">국내</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123020486" target="_blank">구천피 찍고 오천피 밀린 코스피…병오년 22.9% 올라 G20 1위</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/2026123124706" target="_blank">긴축 우려에 사흘째 하락…다우 5만선 붕괴 [뉴욕증시 브리핑]</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-blue">국내</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123020241" target="_blank">[포토] 환호와 탄식이 교차한 2026…'개미의 꿈'은 계속된다</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612252290i" target="_blank">전쟁·Fed 변화·AI 사이클…세계 증시 3대 변수 분석 [골드만삭스]</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-blue">국내</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123019391" target="_blank">여의도 큰손들이 사들인 바이오주 [한경 프리미엄9 TODAY]</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/2026123015786" target="_blank">HD현대중공업 시총 6위서 20위로 추락…'조·방·원' 밀려났다 [분석+]</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-blue">국내</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123018631" target="_blank">삼전닉스, 폐장일 시총 53조 증발…2028년 실적 전망치도 줄하향</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612312415i" target="_blank">AI 악재에 美 증시 사흘째 하락…S&P500 '데드크로스' 경고등 [월가 업&다운]</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
-</div><div class="news-item">
-  <span class="news-badge nb-blue">국내</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123018691" target="_blank">양자컴주 상승 동력 이젠 기대 아닌 '매출'</a></div>
-  
-  
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div>
-      <div class="story-text" style="margin-top:12px">오늘 국내 증시는 삼성전자와 SK하이닉스의 시총 증발 및 실적 전망치 하향으로 하락 압력을 받았으나, 바이오주와 양자컴주(매출 가시화) 등 특정 테마가 주목받았습니다. 또한 ETF 시장의 급성장과 함께 개미 투자자들의 적극적인 참여가 이어지며 변동성 속에서도 G20 최고 수준의 상승률을 기록하는 등 투자 열기가 지속되는 모습입니다.</div>
+      <div class="story-text" style="margin-top:12px">미국 증시가 긴축 우려와 AI 악재로 사흘째 하락하며 S&P500 데드크로스 경고등이 켜진 가운데, 국내 증시에서도 '조·방·원' 등 주도주의 시총 순위가 급변하는 변동성을 보였습니다. 다만 초고수들은 2026년 마지막 거래일에 삼성전자와 SK하이닉스 등 반도체 대형주를 집중 매수하며 반등 가능성에 주목하는 모습을 보였습니다.</div>
     </div>
   </div>
 
@@ -728,12 +744,12 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
 <div id="tab-us" class="tab-panel">
 
   <div class="section">
-    <div class="us-fg-banner" style="background:rgba(120,113,108,0.1);border:1px solid #78716C;">
-  <div class="us-fg-big">😐</div>
+    <div class="us-fg-banner" style="background:rgba(96,165,250,.1);border:1px solid #60a5fa;">
+  <div class="us-fg-big">😨</div>
   <div class="us-fg-right">
-    <div class="us-fg-label" style="color:#78716C">미국 공포/탐욕 지수</div>
-    <div class="us-fg-score" style="color:#78716C">51 <span style="font-size:16px">중립</span></div>
-    <div class="us-fg-desc" style="color:#78716C">VIX 15.5 &nbsp;·&nbsp; S&amp;P RSI 52 &nbsp;·&nbsp; 나스닥 모멘텀 +0.29%</div>
+    <div class="us-fg-label" style="color:#60a5fa">미국 공포/탐욕 지수</div>
+    <div class="us-fg-score" style="color:#60a5fa">44 <span style="font-size:16px">공포</span></div>
+    <div class="us-fg-desc" style="color:#60a5fa">VIX 16.8 &nbsp;·&nbsp; S&amp;P RSI 48 &nbsp;·&nbsp; 나스닥 모멘텀 -0.72%</div>
   </div>
 </div>
   </div>
@@ -747,12 +763,12 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
           <span style="font-size:14px">📈</span>
         </div>
         <div class="us-val-row">
-          <span class="us-val">7,397.15</span>
-          <span class="us-pct-box up">+0.05%</span>
+          <span class="us-val">7,331.44</span>
+          <span class="us-pct-box dn">-0.84%</span>
         </div>
         <div class="rsi-wrap">
-          <div class="rsi-head"><span>RSI</span><span>52</span></div>
-          <div class="rsi-bg"><div class="rsi-fill" style="width:52%"></div></div>
+          <div class="rsi-head"><span>RSI</span><span>48</span></div>
+          <div class="rsi-bg"><div class="rsi-fill" style="width:48%"></div></div>
         </div>
       </div>
       <div class="us-card" onclick="showMacroChart('nasdaq')">
@@ -761,12 +777,12 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
           <span style="font-size:14px">💻</span>
         </div>
         <div class="us-val-row">
-          <span class="us-val">27,836.47</span>
-          <span class="us-pct-box up">+0.29%</span>
+          <span class="us-val">27,555.18</span>
+          <span class="us-pct-box dn">-0.72%</span>
         </div>
         <div class="rsi-wrap">
-          <div class="rsi-head"><span>RSI</span><span>54</span></div>
-          <div class="rsi-bg"><div class="rsi-fill" style="width:54%"></div></div>
+          <div class="rsi-head"><span>RSI</span><span>51</span></div>
+          <div class="rsi-bg"><div class="rsi-fill" style="width:51%"></div></div>
         </div>
       </div>
       <div class="us-card" onclick="showMacroChart('dow')">
@@ -775,12 +791,12 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
           <span style="font-size:14px">🏛️</span>
         </div>
         <div class="us-val-row">
-          <span class="us-val">50,427</span>
-          <span class="us-pct-box dn">-0.06%</span>
+          <span class="us-val">49,963</span>
+          <span class="us-pct-box dn">-0.98%</span>
         </div>
         <div class="rsi-wrap">
-          <div class="rsi-head"><span>RSI</span><span>48</span></div>
-          <div class="rsi-bg"><div class="rsi-fill" style="width:48%"></div></div>
+          <div class="rsi-head"><span>RSI</span><span>44</span></div>
+          <div class="rsi-bg"><div class="rsi-fill" style="width:44%"></div></div>
         </div>
       </div>
       <div class="us-card" onclick="showMacroChart('vix')">
@@ -789,12 +805,12 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
           <span style="font-size:14px">😰</span>
         </div>
         <div class="us-val-row">
-          <span class="us-val">15.51</span>
-          <span class="us-pct-box up">-0.26%</span>
+          <span class="us-val">16.82</span>
+          <span class="us-pct-box dn">+8.17%</span>
         </div>
         <div class="rsi-wrap">
-          <div class="rsi-head"><span>RSI</span><span>40</span></div>
-          <div class="rsi-bg"><div class="rsi-fill" style="width:40%"></div></div>
+          <div class="rsi-head"><span>RSI</span><span>43</span></div>
+          <div class="rsi-bg"><div class="rsi-fill" style="width:43%"></div></div>
         </div>
       </div>
     </div>
@@ -802,22 +818,22 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
       <div class="macro-card" onclick="showMacroChart('tnx')">
         <div class="macro-name">미 10년물</div>
         <div class="macro-val"><span class="up-txt">5.06%</span></div>
-        <div class="macro-chg"><span class="up-txt">▼ 0.00%p</span></div>
+        <div class="macro-chg"><span class="up-txt">▼ 0.01%p</span></div>
       </div>
       <div class="macro-card" onclick="showMacroChart('dxy')">
         <div class="macro-name">달러 인덱스</div>
-        <div class="macro-val"><span class="dn-txt">106.86</span></div>
-        <div class="macro-chg"><span class="dn-txt">▲ 0.05 (0.04%)</span></div>
+        <div class="macro-val"><span class="dn-txt">106.98</span></div>
+        <div class="macro-chg"><span class="dn-txt">▲ 0.17 (0.16%)</span></div>
       </div>
       <div class="macro-card" onclick="showMacroChart('gold')">
         <div class="macro-name">금 선물</div>
-        <div class="macro-val"><span class="dn-txt">$3,562</span></div>
-        <div class="macro-chg"><span class="dn-txt">▼ $1.80 (0.05%)</span></div>
+        <div class="macro-val"><span class="dn-txt">$3,522</span></div>
+        <div class="macro-chg"><span class="dn-txt">▼ $42.60 (1.20%)</span></div>
       </div>
       <div class="macro-card" onclick="showMacroChart('btc')">
         <div class="macro-name">🪙 비트코인</div>
-        <div class="macro-val"><span class="up-txt">$48,958</span></div>
-        <div class="macro-chg"><span class="up-txt">▲ 924.96 (1.93%)</span></div>
+        <div class="macro-val"><span class="up-txt">$50,730</span></div>
+        <div class="macro-chg"><span class="up-txt">▲ 2696.57 (5.61%)</span></div>
       </div>
     </div>
   </div>
@@ -829,30 +845,30 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
         <span class="mkt-sec-title">시장 요약</span>
         <span class="mkt-sec-num">01</span>
       </div>
-      <div class="hashtag-row"><span class="hashtag-pill">#연말혼조세</span><span class="hashtag-pill">#AI보안강세</span><span class="hashtag-pill">#금리인하압박</span><span class="hashtag-pill">#VIX안정</span><span class="hashtag-pill">#실적호조</span></div>
+      <div class="hashtag-row"><span class="hashtag-pill">#연준금리인상</span><span class="hashtag-pill">#VIX급등</span><span class="hashtag-pill">#빅테크조정</span><span class="hashtag-pill">#에너지선방</span><span class="hashtag-pill">#2027전망</span></div>
       <div class="highlight-list"><div class="highlight-item">
   <div class="highlight-dot">·</div>
   <div>
-    <div class="highlight-title">연말 혼조세 마감</div>
-    <div class="highlight-desc">S&P500과 나스닥은 상승했으나 다우는 약보세로 마감했습니다.</div>
+    <div class="highlight-title">연준 매파적 의사록</div>
+    <div class="highlight-desc">추가 금리 인상 시사로 시장 투자심리 위축</div>
   </div>
 </div><div class="highlight-item">
   <div class="highlight-dot">·</div>
   <div>
-    <div class="highlight-title">AI 보안주 급등</div>
-    <div class="highlight-desc">무장된 AI 위협 속 팔로알토 등이 5% 넘게 급등했습니다.</div>
+    <div class="highlight-title">VIX 공포지수 급등</div>
+    <div class="highlight-desc">위험 회피 심리 확대되며 VIX 8% 이상 급등</div>
   </div>
 </div><div class="highlight-item">
   <div class="highlight-dot">·</div>
   <div>
-    <div class="highlight-title">연준 압박 가중</div>
-    <div class="highlight-desc">트럼프의 연준 비판과 금리 인하 요구가 화두가 되었습니다.</div>
+    <div class="highlight-title">트럼프 연준 비판</div>
+    <div class="highlight-desc">금리 인하 요구와 함께 연준과 마찰 부각</div>
   </div>
 </div></div>
-      <div class="story-text">2026년 12월 30일 미국 주식시장은 주요 지수별로 엇갈린 흐름을 보이며 연말 장세를 이어갔습니다. S&P500과 나스닥이 각각 소폭 상승한 반면 다우존스는 약보세로 마감했습니다. VIX 공포지수는 15.51로 하락하며 전반적인 시장 심리는 비교적 안정적인 모습을 유지했습니다.</div>
+      <div class="story-text">2026년 12월 31일 미국 주식시장은 연방공개시장위원회(FOMC) 의사록에서 드러난 매파적 기조의 영향으로 일제히 하락 마감했습니다. S&P500, 나스닥, 다우존스 모두 하락세를 기록한 가운데, 연준 위원들의 추가 금리 인상 가능성 시사가 투자 심리를 짓눌렀습니다. 특히 VIX 공포지수가 8% 이상 급등하며 시장 전반에 경계감이 확산되었습니다.</div>
       <div class="story-block" style="margin-top:10px">
       <div class="story-label" style="color: var(--blue);">🔭 향후 전망</div>
-      <div class="story-text">2027년을 앞두고 AI 기반 사이버 보안과 예측 시장의 향방이 주요 투자 포인트로 부각되고 있습니다. 연준의 통화 정책 변화와 금리 인하 압박에 따른 시장 반응을 예의주시해야 합니다.</div>
+      <div class="story-text">2027년을 앞두고 연준의 금리 경로를 둘러싼 시장의 혼란이 이어질 것으로 보입니다. 향후 발표될 고용 및 물가 지표에 따라 통화정책 기대감이 큰 변동성을 보일 전망입니다.</div>
     </div>
     </div>
   </div>
@@ -868,77 +884,77 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
       <div class="asset-grid"><div class="asset-card">
   <div class="asset-ticker">XLK</div>
   <div class="asset-sub">IT/기술</div>
-  <div class="asset-pct up">+0.58%</div>
+  <div class="asset-pct dn">-0.62%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLC</div>
   <div class="asset-sub">통신서비스</div>
-  <div class="asset-pct dn">-0.35%</div>
+  <div class="asset-pct dn">-0.84%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLE</div>
   <div class="asset-sub">에너지</div>
-  <div class="asset-pct dn">-0.36%</div>
+  <div class="asset-pct up">+1.30%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLV</div>
   <div class="asset-sub">헬스케어</div>
-  <div class="asset-pct up">+0.10%</div>
+  <div class="asset-pct up">+0.20%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLP</div>
   <div class="asset-sub">필수소비재</div>
-  <div class="asset-pct dn">-0.43%</div>
+  <div class="asset-pct dn">-0.06%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLY</div>
   <div class="asset-sub">경기소비재</div>
-  <div class="asset-pct up">+0.19%</div>
+  <div class="asset-pct dn">-0.08%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLF</div>
   <div class="asset-sub">금융</div>
-  <div class="asset-pct dn">-0.11%</div>
+  <div class="asset-pct dn">-0.02%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLI</div>
   <div class="asset-sub">산업재</div>
-  <div class="asset-pct dn">-0.04%</div>
+  <div class="asset-pct dn">-0.31%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLB</div>
   <div class="asset-sub">소재</div>
-  <div class="asset-pct dn">-0.44%</div>
+  <div class="asset-pct up">+0.22%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLRE</div>
   <div class="asset-sub">부동산</div>
-  <div class="asset-pct dn">-0.29%</div>
+  <div class="asset-pct dn">-0.69%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">XLU</div>
   <div class="asset-sub">유틸리티</div>
-  <div class="asset-pct dn">-0.45%</div>
+  <div class="asset-pct dn">-0.09%</div>
 </div></div>
       <div class="asset-group-label">💵 채권</div>
       <div class="asset-grid cols-3"><div class="asset-card">
   <div class="asset-ticker">TLT</div>
   <div class="asset-sub">장기채</div>
-  <div class="asset-pct dn">-0.21%</div>
+  <div class="asset-pct dn">-0.28%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">IEF</div>
   <div class="asset-sub">중기채</div>
-  <div class="asset-pct up">+0.01%</div>
+  <div class="asset-pct dn">-0.23%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">SHY</div>
   <div class="asset-sub">단기채</div>
-  <div class="asset-pct up">+0.04%</div>
+  <div class="asset-pct dn">-0.01%</div>
 </div></div>
       <div class="asset-group-label">🪙 원자재</div>
       <div class="asset-grid cols-3"><div class="asset-card">
   <div class="asset-ticker">GLD</div>
   <div class="asset-sub">금</div>
-  <div class="asset-pct up">+0.24%</div>
+  <div class="asset-pct dn">-1.45%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">USO</div>
   <div class="asset-sub">원유</div>
-  <div class="asset-pct dn">-2.39%</div>
+  <div class="asset-pct dn">-1.75%</div>
 </div><div class="asset-card">
   <div class="asset-ticker">SLV</div>
   <div class="asset-sub">은</div>
-  <div class="asset-pct dn">-0.08%</div>
+  <div class="asset-pct dn">-1.70%</div>
 </div></div>
-      <div class="story-text" style="margin-top:12px">IT/기술 섹터가 상승을 주도한 반면, 유틸리티와 소재, 필수소비재 등 방어적 섹터는 하락세를 보였습니다. 원자재 시장에서는 원유(USO)가 2% 이상 하락한 반면 금(GLD)은 소폭 상승했습니다. 채권 시장은 단기채가 오르고 장기채가 내리는 등 혼조세를 나타냈습니다.</div>
+      <div class="story-text" style="margin-top:12px">대부분의 섹터가 하락한 가운데 에너지(+1.30%)와 헬스케어(+0.20%), 소재(+0.22%) 섹터만이 강보세로 마감하며 방어력을 보였습니다. 반면 기술주와 통신서비스, 부동산 등은 매물 출회로 부진했습니다. 안전자산 선호 심리에도 불구하고 금(GLD)과 원유(USO) 등 주요 원자재 가격은 일제히 하락하며 위험 자산과 동반 조정을 받았습니다.</div>
     </div>
   </div>
 
@@ -953,31 +969,31 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
       <div class="asset-grid"><div class="asset-card" onclick="openChart('NASDAQ:NVDA')" style="cursor:pointer">
   <div class="asset-ticker">NVDA 📈</div>
   <div class="asset-sub">엔비디아</div>
-  <div class="asset-pct dn">-1.34%</div>
+  <div class="asset-pct dn">-1.23%</div>
 </div><div class="asset-card" onclick="openChart('NASDAQ:AAPL')" style="cursor:pointer">
   <div class="asset-ticker">AAPL 📈</div>
   <div class="asset-sub">애플</div>
-  <div class="asset-pct dn">-0.33%</div>
+  <div class="asset-pct dn">-0.10%</div>
 </div><div class="asset-card" onclick="openChart('NASDAQ:MSFT')" style="cursor:pointer">
   <div class="asset-ticker">MSFT 📈</div>
   <div class="asset-sub">마이크로소프트</div>
-  <div class="asset-pct up">+1.15%</div>
+  <div class="asset-pct dn">-0.41%</div>
 </div><div class="asset-card" onclick="openChart('NASDAQ:GOOGL')" style="cursor:pointer">
   <div class="asset-ticker">GOOGL 📈</div>
   <div class="asset-sub">알파벳</div>
-  <div class="asset-pct dn">-0.58%</div>
+  <div class="asset-pct dn">-1.59%</div>
 </div><div class="asset-card" onclick="openChart('NASDAQ:AMZN')" style="cursor:pointer">
   <div class="asset-ticker">AMZN 📈</div>
   <div class="asset-sub">아마존</div>
-  <div class="asset-pct up">+0.47%</div>
+  <div class="asset-pct dn">-0.02%</div>
 </div><div class="asset-card" onclick="openChart('NASDAQ:META')" style="cursor:pointer">
   <div class="asset-ticker">META 📈</div>
   <div class="asset-sub">메타</div>
-  <div class="asset-pct dn">-0.87%</div>
+  <div class="asset-pct dn">-0.97%</div>
 </div><div class="asset-card" onclick="openChart('NASDAQ:TSLA')" style="cursor:pointer">
   <div class="asset-ticker">TSLA 📈</div>
   <div class="asset-sub">테슬라</div>
-  <div class="asset-pct up">+1.15%</div>
+  <div class="asset-pct dn">-0.41%</div>
 </div></div>
       <div class="mover-grid">
         <div class="mover-card up-side">
@@ -985,31 +1001,31 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
           <div class="mover-row" onclick="openChart('NASDAQ:PANW')" style="cursor:pointer">
   <div class="ticker-badge">PA</div>
   <div class="mover-ticker">PANW 📈</div>
-  <div class="mover-pct up">+5.22%</div>
-</div><div class="mover-row" onclick="openChart('NYSE:ANET')" style="cursor:pointer">
-  <div class="ticker-badge">AN</div>
-  <div class="mover-ticker">ANET 📈</div>
-  <div class="mover-pct up">+1.99%</div>
-</div><div class="mover-row" onclick="openChart('NASDAQ:TSLA')" style="cursor:pointer">
-  <div class="ticker-badge">TS</div>
-  <div class="mover-ticker">TSLA 📈</div>
-  <div class="mover-pct up">+1.15%</div>
+  <div class="mover-pct up">+1.52%</div>
+</div><div class="mover-row" onclick="openChart('NYSE:WMT')" style="cursor:pointer">
+  <div class="ticker-badge">WM</div>
+  <div class="mover-ticker">WMT 📈</div>
+  <div class="mover-pct up">+0.23%</div>
+</div><div class="mover-row" onclick="openChart('NASDAQ:AMZN')" style="cursor:pointer">
+  <div class="ticker-badge">AM</div>
+  <div class="mover-ticker">AMZN 📈</div>
+  <div class="mover-pct dn">-0.02%</div>
 </div>
         </div>
         <div class="mover-card dn-side">
           <div class="mover-head dn">📉 급락 Top 3</div>
-          <div class="mover-row" onclick="openChart('NASDAQ:NVDA')" style="cursor:pointer">
-  <div class="ticker-badge">NV</div>
-  <div class="mover-ticker">NVDA 📈</div>
-  <div class="mover-pct dn">-1.34%</div>
-</div><div class="mover-row" onclick="openChart('NASDAQ:ARM')" style="cursor:pointer">
+          <div class="mover-row" onclick="openChart('NASDAQ:ARM')" style="cursor:pointer">
   <div class="ticker-badge">AR</div>
   <div class="mover-ticker">ARM 📈</div>
-  <div class="mover-pct dn">-1.07%</div>
-</div><div class="mover-row" onclick="openChart('NASDAQ:META')" style="cursor:pointer">
-  <div class="ticker-badge">ME</div>
-  <div class="mover-ticker">META 📈</div>
-  <div class="mover-pct dn">-0.87%</div>
+  <div class="mover-pct dn">-3.92%</div>
+</div><div class="mover-row" onclick="openChart('NASDAQ:INTC')" style="cursor:pointer">
+  <div class="ticker-badge">IN</div>
+  <div class="mover-ticker">INTC 📈</div>
+  <div class="mover-pct dn">-1.61%</div>
+</div><div class="mover-row" onclick="openChart('NASDAQ:GOOGL')" style="cursor:pointer">
+  <div class="ticker-badge">GO</div>
+  <div class="mover-ticker">GOOGL 📈</div>
+  <div class="mover-pct dn">-1.59%</div>
 </div>
         </div>
       </div>
@@ -1018,35 +1034,35 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
   <div class="ticker-badge">MU</div>
   <div class="earn-body">
     <div class="earn-head">마이크론 테크놀로지(MU) <span class="earn-period">2027년 Q1</span></div>
-    <div class="earn-summary">EPS 39.93으로 시장 예상을 상회하는 호실적 기록</div>
+    <div class="earn-summary">EPS 39.93으로 시장 예상치 크게 상회하며 호실적 기록</div>
   </div>
 </div><div class="earn-item">
   <div class="ticker-badge">AC</div>
   <div class="earn-body">
     <div class="earn-head">액센츄어(ACN) <span class="earn-period">2027년 Q1</span></div>
-    <div class="earn-summary">EPS 4.06을 기록하며 시장 예상치 상회 달성</div>
+    <div class="earn-summary">EPS 4.06 달성하며 시장 예상치 상회</div>
+  </div>
+</div><div class="earn-item is-extra">
+  <div class="ticker-badge">NK</div>
+  <div class="earn-body">
+    <div class="earn-head">나이키(NKE) <span class="earn-period">2027년 Q2</span></div>
+    <div class="earn-summary">EPS 0.37로 예상치 하회하며 부진한 실적 기록</div>
   </div>
 </div><div class="earn-item is-extra">
   <div class="ticker-badge">GI</div>
   <div class="earn-body">
     <div class="earn-head">제너럴 밀스(GIS) <span class="earn-period">2027년 Q2</span></div>
-    <div class="earn-summary">EPS 1.06으로 시장 컨센서스를 상회하는 실적 발표</div>
+    <div class="earn-summary">EPS 1.06 기록하며 예상치 상회</div>
   </div>
 </div><div class="earn-item is-extra">
-  <div class="ticker-badge">LE</div>
+  <div class="ticker-badge">KM</div>
   <div class="earn-body">
-    <div class="earn-head">레나(LEN) <span class="earn-period">2026년 Q4</span></div>
-    <div class="earn-summary">EPS 0.75를 기록하며 시장 예상치 하회</div>
-  </div>
-</div><div class="earn-item is-extra">
-  <div class="ticker-badge">FD</div>
-  <div class="earn-body">
-    <div class="earn-head">팩트셋 리서치 시스템즈(FDS) <span class="earn-period">2027년 Q1</span></div>
-    <div class="earn-summary">EPS 5.25로 시장 예상치 상회하며 견조한 실적 시현</div>
+    <div class="earn-head">카맥스(KMX) <span class="earn-period">2027년 Q3</span></div>
+    <div class="earn-summary">EPS 0.76으로 예상치 큰 폭 상회</div>
   </div>
 </div></div>
       <div class="earn-more-btn" data-more-label="▼ 3개 더 보기" data-less-label="▲ 접기" onclick="toggleEarnMore(this)">▼ 3개 더 보기</div>
-      <div class="story-text">매그니피센트 7 내에서는 마이크로소프트와 테슬라가 상승한 반면, 엔비디아와 메타는 조정을 받았습니다. 특히 사이버 보안 관련주인 팔로알토가 5% 넘게 급등하며 시장의 이목을 집중시켰습니다. 반도체 및 빅테크 종목들은 개별 이슈에 따라 차별화된 흐름을 보였습니다.</div>
+      <div class="story-text">매그니피센트 7을 비롯한 대형 기술주들이 일제히 약세를 보이며 지수 하락을 주도했습니다. 알파벳(-1.59%), 브로드컴(-1.52%), 엔비디아(-1.23%) 등이 부진한 흐름을 보인 반면, 무기화된 AI 환경 속에서 사이버보안 관련주인 팔로알토(+1.52%)는 상대적인 강세를 나타냈습니다.</div>
     </div>
   </div>
 
@@ -1059,40 +1075,40 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
       </div>
       <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 14px;">
         <div class="tech-row">
-  <div class="tech-name">S&amp;P 500 RSI (52)</div>
-  <div style="display:flex;align-items:center">
-    <div class="rsi-bg" style="width:60px;margin-right:8px"><div class="rsi-fill" style="width:52%"></div></div>
-    <span class="tech-sig" style="background:rgba(120,113,108,0.12);color:#78716C">중립</span>
-  </div>
-</div>
-<div class="tech-row">
-  <div class="tech-name">나스닥 RSI (54)</div>
-  <div style="display:flex;align-items:center">
-    <div class="rsi-bg" style="width:60px;margin-right:8px"><div class="rsi-fill" style="width:54%"></div></div>
-    <span class="tech-sig" style="background:rgba(120,113,108,0.12);color:#78716C">중립</span>
-  </div>
-</div>
-<div class="tech-row">
-  <div class="tech-name">다우존스 RSI (48)</div>
+  <div class="tech-name">S&amp;P 500 RSI (48)</div>
   <div style="display:flex;align-items:center">
     <div class="rsi-bg" style="width:60px;margin-right:8px"><div class="rsi-fill" style="width:48%"></div></div>
     <span class="tech-sig" style="background:rgba(120,113,108,0.12);color:#78716C">중립</span>
   </div>
 </div>
 <div class="tech-row">
+  <div class="tech-name">나스닥 RSI (51)</div>
+  <div style="display:flex;align-items:center">
+    <div class="rsi-bg" style="width:60px;margin-right:8px"><div class="rsi-fill" style="width:51%"></div></div>
+    <span class="tech-sig" style="background:rgba(120,113,108,0.12);color:#78716C">중립</span>
+  </div>
+</div>
+<div class="tech-row">
+  <div class="tech-name">다우존스 RSI (44)</div>
+  <div style="display:flex;align-items:center">
+    <div class="rsi-bg" style="width:60px;margin-right:8px"><div class="rsi-fill" style="width:44%"></div></div>
+    <span class="tech-sig" style="background:rgba(120,113,108,0.12);color:#78716C">중립</span>
+  </div>
+</div>
+<div class="tech-row">
   <div class="tech-name">S&amp;P 500 MACD</div>
-  <span class="tech-sig" style="background:rgba(120,113,108,0.12);color:#78716C">수렴</span>
+  <span class="tech-sig" style="background:rgba(190,18,60,0.12);color:#BE123C">데드크로스</span>
 </div>
 <div class="tech-row">
   <div class="tech-name">나스닥 MACD</div>
-  <span class="tech-sig" style="background:rgba(120,113,108,0.12);color:#78716C">수렴</span>
+  <span class="tech-sig" style="background:rgba(190,18,60,0.12);color:#BE123C">데드크로스</span>
 </div>
 <div class="tech-row">
-  <div class="tech-name">볼린저밴드 (VIX 15.5)</div>
+  <div class="tech-name">볼린저밴드 (VIX 16.8)</div>
   <span class="tech-sig" style="background:rgba(120,113,108,0.12);color:#78716C">밴드 내 정상</span>
 </div>
       </div>
-      <div class="story-text" style="margin-top:12px">VIX 공포지수가 15.51로 하락하며 시장의 변동성 우려는 한결 완화된 상태입니다. 기술적 지표 상 대형 기술주와 성장주의 선별적 접근이 유효한 안정적 장세가 이어지고 있습니다.</div>
+      <div class="story-text" style="margin-top:12px">VIX 지수가 16.82로 8% 넘게 급등하며 단기 변동성 확대 신호를 보였습니다. 지수들이 주요 이탈 구간에서 조정을 받고 있어 리스크 관리가 필수적인 국면입니다.</div>
     </div>
   </div>
 
@@ -1104,6 +1120,18 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
         <span class="mkt-sec-num">05</span>
       </div>
       <div class="news-item">
+  <span class="news-badge nb-blue">해외</span>
+  <div class="news-title"><a href="https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html" target="_blank">Prediction market traders are split on rate outlook for 2027</a></div>
+  
+  <div class="news-summary">Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basi…</div>
+  <div class="news-meta">CNBC Markets · 12월 31일</div>
+</div><div class="news-item">
+  <span class="news-badge nb-blue">해외</span>
+  <div class="news-title"><a href="https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html" target="_blank">Fed officials see more rate hikes ahead, with some open to bigger moves, mi…</a></div>
+  
+  <div class="news-summary">The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.</div>
+  <div class="news-meta">CNBC Markets · 12월 31일</div>
+</div><div class="news-item">
   <span class="news-badge nb-blue">해외</span>
   <div class="news-title"><a href="https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html" target="_blank">2026 was a pivotal year for prediction markets. What awaits them in 2027</a></div>
   
@@ -1133,20 +1161,8 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
   
   <div class="news-summary">Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export con…</div>
   <div class="news-meta">CNBC Markets · 12월 19일</div>
-</div><div class="news-item">
-  <span class="news-badge nb-blue">해외</span>
-  <div class="news-title"><a href="https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html" target="_blank">The Fed is rethinking how it signals interest rates. What could replace the…</a></div>
-  
-  <div class="news-summary">The central bank's famous "dot plot" faces an uncertain future.</div>
-  <div class="news-meta">CNBC Markets · 12월 19일</div>
-</div><div class="news-item">
-  <span class="news-badge nb-blue">해외</span>
-  <div class="news-title"><a href="https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html" target="_blank">New York Fed President Williams says AI-driven inflation likely will requir…</a></div>
-  
-  <div class="news-summary">Williams told CNBC in a live interview that AI is creating demand in the economy…</div>
-  <div class="news-meta">CNBC Markets · 12월 19일</div>
 </div>
-      <div class="story-text" style="margin-top:12px">트럼프의 연준 비판과 금리 인하 요구가 지속되는 가운데, 무장된 AI로 인한 사이버 보안의 중요성이 강조되고 있습니다. 투자자들은 다가오는 2027년 새로운 규제 환경과 기술 트렌드 변화에 대비해야 합니다.</div>
+      <div class="story-text" style="margin-top:12px">연준의 추가 금리 인상 가능성과 트럼프 전 대통령의 금리 인하 압박이 맞물리며 정책 불확실성이 커졌습니다. 2027년 통화정책 방향을 둘러싼 베팅이 엇갈리고 있어 신중한 접근이 필요합니다.</div>
     </div>
   </div>
 
@@ -1163,7 +1179,7 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
         <span class="mkt-sec-num">01</span>
       </div>
       <div class="macro-grid">
-  <div class="macro-card"><div class="macro-name">한은 기준금리</div><div class="macro-val" style="color:var(--gold)">3.00%</div><div class="macro-chg" style="font-size:9px;color:var(--t3)">20261104</div></div>
+  <div class="macro-card"><div class="macro-name">한은 기준금리</div><div class="macro-val" style="color:var(--gold)">3.00%</div><div class="macro-chg" style="font-size:9px;color:var(--t3)">20261105</div></div>
   <div class="macro-card"><div class="macro-name">국고채 3년</div><div class="macro-val" style="color:var(--gold)">3.55%</div><div class="macro-chg" style="font-size:9px;color:var(--t3)">시장금리</div></div>
   <div class="macro-card"><div class="macro-name">국고채 10년</div><div class="macro-val" style="color:var(--gold)">3.61%</div><div class="macro-chg" style="font-size:9px;color:var(--t3)">장기금리</div></div>
   <div class="macro-card"><div class="macro-name">주담대 금리</div><div class="macro-val" style="color:var(--dn)">4.96%</div><div class="macro-chg" style="font-size:9px;color:var(--t3)">202611월 신규취급</div></div>
@@ -1183,7 +1199,7 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
       <div style="font-size:10px;color:var(--t3);margin-bottom:6px;">서울 주요 구 평균 · 2026년 12월</div>
 <table class="apt-table">
   <thead><tr><th>구</th><th>평균가</th><th>거래량</th></tr></thead>
-  <tbody><tr><td><strong>강남구</strong></td><td style="text-align:right">274,653만원</td><td style="text-align:right;color:var(--t3)">56건</td></tr><tr><td><strong>서초구</strong></td><td style="text-align:right">180,491만원</td><td style="text-align:right;color:var(--t3)">100건</td></tr><tr><td><strong>송파구</strong></td><td style="text-align:right">187,158만원</td><td style="text-align:right;color:var(--t3)">73건</td></tr><tr><td><strong>마포구</strong></td><td style="text-align:right">29,267만원</td><td style="text-align:right;color:var(--t3)">100건</td></tr><tr><td><strong>강서구</strong></td><td style="text-align:right">89,137만원</td><td style="text-align:right;color:var(--t3)">100건</td></tr><tr><td><strong>노원구</strong></td><td style="text-align:right">39,315만원</td><td style="text-align:right;color:var(--t3)">100건</td></tr></tbody>
+  <tbody><tr><td><strong>강남구</strong></td><td style="text-align:right">275,854만원</td><td style="text-align:right;color:var(--t3)">62건</td></tr><tr><td><strong>서초구</strong></td><td style="text-align:right">180,491만원</td><td style="text-align:right;color:var(--t3)">100건</td></tr><tr><td><strong>송파구</strong></td><td style="text-align:right">187,158만원</td><td style="text-align:right;color:var(--t3)">73건</td></tr><tr><td><strong>마포구</strong></td><td style="text-align:right">29,267만원</td><td style="text-align:right;color:var(--t3)">100건</td></tr><tr><td><strong>강서구</strong></td><td style="text-align:right">89,807만원</td><td style="text-align:right;color:var(--t3)">100건</td></tr><tr><td><strong>노원구</strong></td><td style="text-align:right">44,407만원</td><td style="text-align:right;color:var(--t3)">100건</td></tr></tbody>
 </table>
 <div style="font-size:10px;color:var(--t3);margin-top:6px;">출처: 국토교통부 실거래가 · <a href="https://rt.molit.go.kr" target="_blank" style="color:var(--t3)">rt.molit.go.kr</a></div>
     </div>
@@ -1210,48 +1226,48 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
       </div>
       <div class="news-item" style="border-left-color:var(--orange);">
   <span class="news-badge nb-orange">부동산</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123021011" target="_blank">서초 반포현대 재건축 부담금 175억 확정</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/2026122977286" target="_blank">맘대로 방 구조 꾸미고·AI가 냉방 켠다…미래의 아파트 [내일의집下]</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item" style="border-left-color:var(--orange);">
   <span class="news-badge nb-orange">부동산</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123019321" target="_blank">'10억→15억' 서울 아니었다…집값 상승 1위 찍은 동네</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/2026123130127" target="_blank">1인 자영업자도 육아수당 150만원…내년에 달라지는 것들</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item" style="border-left-color:var(--orange);">
   <span class="news-badge nb-orange">부동산</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612301198i" target="_blank">LH, 민간 매각 대신 '직접시행'으로 성과냈다…올해 목표치 134% 달성</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/2026123130086" target="_blank">"피라미드에 로봇개가"…장항준이 연출한 이 아파트 광고</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item" style="border-left-color:var(--orange);">
   <span class="news-badge nb-orange">부동산</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612309963i" target="_blank">전세난 숨통 트일까…'든든전세주택' 900가구 오늘부터 모집</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612312705i" target="_blank">첫차 타고 출근해도, 만 13~18세도…모두의카드 혜택 넓어진다</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item" style="border-left-color:var(--orange);">
   <span class="news-badge nb-orange">부동산</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612301224i" target="_blank">국내 첫 영구임대 하계5단지...49층 1336가구로</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/2026123129076" target="_blank">'30억 시세차익' 반포 디에이치 124 , 내달 5일 1순위 청약</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item" style="border-left-color:var(--orange);">
   <span class="news-badge nb-orange">부동산</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123017471" target="_blank">'세계유산 문턱' 넘은 태릉CC, 2029년 첫 삽</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612312765i" target="_blank">아파트 다 짓고도 '텅텅'…'악성 미분양' 2300가구 쌓인 곳</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item" style="border-left-color:var(--orange);">
   <span class="news-badge nb-orange">부동산</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123017501" target="_blank">송파 1위→23위, 성북 19위→1위…1년 만에 뒤집힌 서울 집값 순위</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/2026123126466" target="_blank">'비싼 집은 못 사요'…서울서 나홀로 거래 늘어난 아파트</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div>
-      <div class="story-text" style="margin-top:12px">서울 내 집값 상승 지역의 순위가 급변하고 강남 재건축 부담금이 확정되는 등 국지적인 가격 변동성이 커지고 있습니다. 또한, LH의 직접시행 성과와 든든전세주택·노후 임대단지 재정비 등 공공 중심의 주택 공급 정책이 본격화되고 있어, 실수요자는 급변하는 지역별 시세와 공공 공급 물량을 주시해야 합니다.</div>
+      <div class="story-text" style="margin-top:12px">오늘 부동산 시장은 '반포 디에이치' 같은 강남권 로또 청약의 열기가 지속되는 한편, 지방을 중심으로 '악성 미분양'이 적체되는 양극화 현상이 뚜렷합니다. 동시에 서울에서는 대출 규제로 인해 상대적으로 저렴한 '나홀로 아파트' 거래가 늘고 있어, 실수요자는 자금력에 맞춘 선별적 접근이 필요합니다.</div>
     </div>
   </div>
 
@@ -1288,7 +1304,7 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
           </div>
           <table class="apt-table">
           <thead><tr><th>평형</th><th>실거래 (2026.10)</th></tr></thead>
-          <tbody><tr><td><strong>12평</strong> 25㎡</td><td>7억8,700만</td></tr><tr><td><strong>16평</strong> 35㎡</td><td>9억3,000만</td></tr><tr><td><strong>18평</strong> 39㎡</td><td>11억7,300만</td></tr><tr><td><strong>22평</strong> 46㎡</td><td>9억2,500만</td></tr></tbody>
+          <tbody><tr><td><strong>12평</strong> 25㎡</td><td>7억8,700만</td></tr><tr><td><strong>16평</strong> 35㎡</td><td>9억2,500만</td></tr><tr><td><strong>18평</strong> 39㎡</td><td>12억0만</td></tr><tr><td><strong>22평</strong> 46㎡</td><td>9억2,500만</td></tr></tbody>
         </table>
           <div class="remodel-steps"><div class="remodel-label">리모델링 진행 — 포스코이앤씨 · 더샵 골든하임</div><div class="step-row step-done"><div class="step-dot"></div><div class="step-text">조합설립 · 시공사 선정 · 안전진단 · 교통영향평가 · 도시건축위 사전자문 완료</div></div><div class="step-row step-current"><div class="step-dot"></div><div class="step-text">건축심의 + 안전성검토 진행 중 (2026년 중반 결론 예상)</div></div><div class="step-row step-todo"><div class="step-dot"></div><div class="step-text">사업계획승인 → 1,316 → 1,440세대 (+124가구)</div></div></div>
           <div class="invest-point">📍 강남3구 소형 최저가 · 더샵 브랜드 예정 · 18평 프리미엄↑<br>
@@ -1314,46 +1330,46 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
     <div class="section-label">핫이슈 뉴스</div>
     <div class="news-item">
   <span class="news-badge nb-red">이슈</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612302293i" target="_blank">카드도 인터넷도 먹통 된다면…월가가 주목한 주식들</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612313123i" target="_blank">새해부터 꼬깔콘 1800원·빵빠레 1500원…롯데웰푸드 가격 인상</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-red">이슈</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612302195i" target="_blank">엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612313097i" target="_blank">해킹 공포에 현금 쌓는 캐나다…'밀레니엄 버그' 이후 최대</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-red">이슈</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612302184i" target="_blank">구글 AI코드도 털렸다…보안업계가 더 두려워하는 것은?</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612312697i" target="_blank">[단독] RGA재보험 한국 대표에 이은화</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-red">이슈</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612302147i" target="_blank">엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612313009i" target="_blank">김종현 협회장 "핀테크산업협회 법정단체 전환 추진"</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-red">이슈</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612299525i" target="_blank">한국서 먹던 거랑 다르네?…'메로나'의 비밀 알고 보니 [권용훈의 트렌드워치]</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612312906g" target="_blank">겨울이 겨울 같지 않다 싶었는데…뒤늦게 불티난 상품</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-red">이슈</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/202612301074g" target="_blank">패딩 하나 장만할까 고민했는데…새해 '반가운 소식' [트렌드+]</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612313069g" target="_blank">정용진, 트럼프·머스크 만난다…美 첨단산업 투자 확대 모색</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div><div class="news-item">
   <span class="news-badge nb-red">이슈</span>
-  <div class="news-title"><a href="https://www.hankyung.com/article/2026123021191" target="_blank">방미통위, 유진 'YTN 최대주주' 자격 직권 취소</a></div>
+  <div class="news-title"><a href="https://www.hankyung.com/article/202612313061i" target="_blank">하나은행, 내달 5일부터 신용대출 한도 제한 완화</a></div>
   
   
-  <div class="news-meta">한국경제 · 12월 30일</div>
+  <div class="news-meta">한국경제 · 12월 31일</div>
 </div>
   </div>
 
@@ -1425,7 +1441,7 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
         <span class="mkt-sec-title">미국 ETF</span>
         <span class="mkt-sec-num">02</span>
       </div>
-      <div class="stock-row" onclick="openChart('AMEX:SPY')" style="cursor:pointer"><div class="etf-name">SPY <span onclick="event.stopPropagation();openChart('AMEX:SPY')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">S&P 500</span></div><div class="stock-right"><span class="up-txt">▲0.07%</span><span class="stock-amt">$736.41</span></div></div><div class="stock-row" onclick="openChart('NASDAQ:QQQ')" style="cursor:pointer"><div class="etf-name">QQQ <span onclick="event.stopPropagation();openChart('NASDAQ:QQQ')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">나스닥 100</span></div><div class="stock-right"><span class="up-txt">▲0.34%</span><span class="stock-amt">$676.54</span></div></div><div class="stock-row" onclick="openChart('AMEX:IWM')" style="cursor:pointer"><div class="etf-name">IWM <span onclick="event.stopPropagation();openChart('AMEX:IWM')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">러셀 2000</span></div><div class="stock-right"><span class="dn-txt">▼0.65%</span><span class="stock-amt">$264.90</span></div></div><div class="stock-row" onclick="openChart('NASDAQ:SOXX')" style="cursor:pointer"><div class="etf-name">SOXX <span onclick="event.stopPropagation();openChart('NASDAQ:SOXX')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">반도체</span></div><div class="stock-right"><span class="dn-txt">▼0.09%</span><span class="stock-amt">$139.59</span></div></div><div class="stock-row" onclick="openChart('AMEX:GLD')" style="cursor:pointer"><div class="etf-name">GLD <span onclick="event.stopPropagation();openChart('AMEX:GLD')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">금</span></div><div class="stock-right"><span class="up-txt">▲0.21%</span><span class="stock-amt">$325.04</span></div></div><div class="stock-row" onclick="openChart('NASDAQ:TLT')" style="cursor:pointer"><div class="etf-name">TLT <span onclick="event.stopPropagation();openChart('NASDAQ:TLT')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">미국 장기채</span></div><div class="stock-right"><span class="dn-txt">▼0.21%</span><span class="stock-amt">$79.29</span></div></div><div class="stock-row" onclick="openChart('AMEX:ARKK')" style="cursor:pointer"><div class="etf-name">ARKK <span onclick="event.stopPropagation();openChart('AMEX:ARKK')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">ARK 혁신</span></div><div class="stock-right"><span class="up-txt">▲0.57%</span><span class="stock-amt">$75.77</span></div></div><div class="stock-row" onclick="openChart('AMEX:XLE')" style="cursor:pointer"><div class="etf-name">XLE <span onclick="event.stopPropagation();openChart('AMEX:XLE')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">에너지 섹터</span></div><div class="stock-right"><span class="dn-txt">▼0.38%</span><span class="stock-amt">$62.87</span></div></div>
+      <div class="stock-row" onclick="openChart('AMEX:SPY')" style="cursor:pointer"><div class="etf-name">SPY <span onclick="event.stopPropagation();openChart('AMEX:SPY')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">S&P 500</span></div><div class="stock-right"><span class="dn-txt">▼0.86%</span><span class="stock-amt">$729.61</span></div></div><div class="stock-row" onclick="openChart('NASDAQ:QQQ')" style="cursor:pointer"><div class="etf-name">QQQ <span onclick="event.stopPropagation();openChart('NASDAQ:QQQ')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">나스닥 100</span></div><div class="stock-right"><span class="dn-txt">▼0.69%</span><span class="stock-amt">$669.63</span></div></div><div class="stock-row" onclick="openChart('AMEX:IWM')" style="cursor:pointer"><div class="etf-name">IWM <span onclick="event.stopPropagation();openChart('AMEX:IWM')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">러셀 2000</span></div><div class="stock-right"><span class="dn-txt">▼1.57%</span><span class="stock-amt">$262.45</span></div></div><div class="stock-row" onclick="openChart('NASDAQ:SOXX')" style="cursor:pointer"><div class="etf-name">SOXX <span onclick="event.stopPropagation();openChart('NASDAQ:SOXX')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">반도체</span></div><div class="stock-right"><span class="dn-txt">▼1.35%</span><span class="stock-amt">$137.82</span></div></div><div class="stock-row" onclick="openChart('AMEX:GLD')" style="cursor:pointer"><div class="etf-name">GLD <span onclick="event.stopPropagation();openChart('AMEX:GLD')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">금</span></div><div class="stock-right"><span class="dn-txt">▼0.65%</span><span class="stock-amt">$322.23</span></div></div><div class="stock-row" onclick="openChart('NASDAQ:TLT')" style="cursor:pointer"><div class="etf-name">TLT <span onclick="event.stopPropagation();openChart('NASDAQ:TLT')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">미국 장기채</span></div><div class="stock-right"><span class="dn-txt">▼0.36%</span><span class="stock-amt">$79.17</span></div></div><div class="stock-row" onclick="openChart('AMEX:ARKK')" style="cursor:pointer"><div class="etf-name">ARKK <span onclick="event.stopPropagation();openChart('AMEX:ARKK')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">ARK 혁신</span></div><div class="stock-right"><span class="dn-txt">▼0.89%</span><span class="stock-amt">$74.67</span></div></div><div class="stock-row" onclick="openChart('AMEX:XLE')" style="cursor:pointer"><div class="etf-name">XLE <span onclick="event.stopPropagation();openChart('AMEX:XLE')" style="cursor:pointer;font-size:9px">📈</span> <span style="font-size:9px;color:var(--t3)">에너지 섹터</span></div><div class="stock-right"><span class="dn-txt">▼0.69%</span><span class="stock-amt">$62.67</span></div></div>
     </div>
   </div>
 
@@ -1459,7 +1475,7 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
           <div class="stock-row" onclick="openChart('KRX:069500')" style="cursor:pointer"><div class="etf-name">KODEX 200 <span onclick="event.stopPropagation();openChart('KRX:069500')" style="cursor:pointer;font-size:9px">📈</span></div><div class="stock-right"><span class="dn-txt">▼1.72%</span><span class="stock-amt">79,720</span></div></div><div class="stock-row" onclick="openChart('KRX:122630')" style="cursor:pointer"><div class="etf-name">KODEX 레버리지 <span onclick="event.stopPropagation();openChart('KRX:122630')" style="cursor:pointer;font-size:9px">📈</span></div><div class="stock-right"><span class="dn-txt">▼3.66%</span><span class="stock-amt">53,540</span></div></div><div class="stock-row" onclick="openChart('KRX:114800')" style="cursor:pointer"><div class="etf-name">KODEX 인버스 <span onclick="event.stopPropagation();openChart('KRX:114800')" style="cursor:pointer;font-size:9px">📈</span></div><div class="stock-right"><span class="up-txt">▲1.87%</span><span class="stock-amt">1,253</span></div></div><div class="stock-row" onclick="openChart('KRX:360750')" style="cursor:pointer"><div class="etf-name">TIGER 미국S&P500 <span onclick="event.stopPropagation();openChart('KRX:360750')" style="cursor:pointer;font-size:9px">📈</span></div><div class="stock-right"><span class="dn-txt">▼0.06%</span><span class="stock-amt">24,510</span></div></div><div class="stock-row" onclick="openChart('KRX:305720')" style="cursor:pointer"><div class="etf-name">KODEX 2차전지산업 <span onclick="event.stopPropagation();openChart('KRX:305720')" style="cursor:pointer;font-size:9px">📈</span></div><div class="stock-right"><span class="up-txt">▲4.08%</span><span class="stock-amt">14,030</span></div></div><div class="stock-row" onclick="openChart('KRX:091160')" style="cursor:pointer"><div class="etf-name">KODEX 반도체 <span onclick="event.stopPropagation();openChart('KRX:091160')" style="cursor:pointer;font-size:9px">📈</span></div><div class="stock-right"><span class="dn-txt">▼0.77%</span><span class="stock-amt">87,275</span></div></div><div class="stock-row" onclick="openChart('KRX:132030')" style="cursor:pointer"><div class="etf-name">KODEX 골드선물(H) <span onclick="event.stopPropagation();openChart('KRX:132030')" style="cursor:pointer;font-size:9px">📈</span></div><div class="stock-right"><span class="dn-txt">▼1.26%</span><span class="stock-amt">19,205</span></div></div><div class="stock-row" onclick="openChart('KRX:379800')" style="cursor:pointer"><div class="etf-name">KODEX 미국나스닥100TR <span onclick="event.stopPropagation();openChart('KRX:379800')" style="cursor:pointer;font-size:9px">📈</span></div><div class="stock-right"><span class="dn-txt">▼0.02%</span><span class="stock-amt">22,220</span></div></div>
         </div>
       </div>
-      <div class="story-text" style="margin-top:12px">오늘 국내 ETF 시장은 2차전지 테마가 큰 폭으로 상승하며 강세를 주도한 반면, 반도체와 배당성장주는 약세를 보였습니다. 미국 증시는 혼조세를 보인 가운데 QQQ 등 기술주 중심의 선별적인 상승세가 나타났습니다.</div>
+      <div class="story-text" style="margin-top:12px">오늘 국내 시장은 2차전지와 헬스케어, 일부 방산 및 배당 테마가 상승세를 주도한 반면, 반도체와 원자재는 약세를 보였습니다. 미국 시장은 S&P 500, 나스닥 등 주요 지수와 함께 반도체(SOXX) 및 러셀 2000(IWM)이 전반적인 하락 마감하며 조정을 받았습니다.</div>
     </div>
   </div>
 
@@ -1474,7 +1490,57 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
     </div>
   </div>
   <div class="section">
-    <div style="color:var(--t3);font-size:12px;padding:20px 0;text-align:center;">AI 분석 준비 중</div>
+    <div class="idea-headline">🚨 긴축 공포와 2027 금리 불확실성</div>
+<div class="idea-theme">
+  <div class="idea-theme-title">🔭 이번 주 시장 테마</div>
+  <div style="font-size:12.5px;color:var(--t1);line-height:1.7">미국 연방준비제도(Fed)의 추가 금리 인상 시사 및 긴축 우려로 뉴욕증시가 하락 마감하며 글로벌 자산시장의 변동성이 확대되고 있습니다. 코스피는 5,100선 위에서 숨 고르기를 보이는 반면 코스닥은 상승세를 기록하는 등 차별화 장세가 연출되고 있습니다. 다가오는 2027년 통화정책 불확실성과 트럼프 행정부의 연준 압박 속에서, 방어적 포트폴리오 구축과 실적 기반 우량주 선별 접근이 필수적입니다.</div>
+</div>
+<div class="section-label" style="margin-top:16px">📈 주목 섹터</div>
+<div class="idea-card">
+  <div class="idea-card-head">
+    <span class="idea-sector">사이버보안</span>
+    <span class="idea-badge up">주목</span>
+  </div>
+  <div class="idea-body">무기화된 AI 기술의 발전과 함께 사이버 위협이 고도화되면서 2027년 핵심 투자처로 급부상하고 있습니다. 주요 벤처 투자자와 시장 전문가들이 구조적 성장을 예상하며 대규모 자본 유입이 기대됩니다.</div>
+  <div class="idea-meta">
+    <span><span class="idea-meta-label">촉매</span>AI 기반 고도화된 사이버 공격에 대응하는 보안 솔루션 수요 급증</span>
+    <span><span class="idea-meta-label">리스크</span>단기 기술주 전반의 밸류에이션 부담 및 매크로 변동성</span>
+  </div>
+</div><div class="idea-card">
+  <div class="idea-card-head">
+    <span class="idea-sector">대형 반도체 (삼성전자·SK하이닉스)</span>
+    <span class="idea-badge up">주목</span>
+  </div>
+  <div class="idea-body">국내 증시 마지막 거래일까지 초고수 투자자들이 삼성전자와 SK하이닉스를 집중 매수하며 반도체 업황 신뢰를 재확인했습니다. 글로벌 지수 조정 속에서도 국내 주도주의 펀더멘털은 견조하게 유지되고 있습니다.</div>
+  <div class="idea-meta">
+    <span><span class="idea-meta-label">촉매</span>AI 사이클 지속에 따른 메모리 반도체 실적 개선 기대감</span>
+    <span><span class="idea-meta-label">리스크</span>미국 증시 긴축 우려 확산에 따른 외국인 수급 이탈 가능성</span>
+  </div>
+</div>
+<div class="section-label" style="margin-top:16px">⚠️ 주의 섹터</div>
+<div class="idea-card">
+  <div class="idea-card-head">
+    <span class="idea-sector">조선·방산·원자력 ('조·방·원')</span>
+    <span class="idea-badge dn">주의</span>
+  </div>
+  <div class="idea-body">HD현대중공업의 시가총액 순위가 급락하는 등 최근 주도주였던 '조·방·원' 섹터가 차익실현 매물과 함께 모멘텀 약화 조짐을 보이고 있습니다.</div>
+</div><div class="idea-card">
+  <div class="idea-card-head">
+    <span class="idea-sector">원자재 및 에너지 (유금속 관련)</span>
+    <span class="idea-badge dn">주의</span>
+  </div>
+  <div class="idea-body">브렌트유가 3.9% 이상 급락하고 금 가격도 조정을 받는 등 원자재 가격 하방 압력이 커져 관련 기업들의 단기 실적 모멘텀이 둔화될 수 있습니다.</div>
+</div>
+<div class="section-label" style="margin-top:16px">🚨 핵심 리스크</div>
+<div class="apt-card"><div class="risk-row"><span class="risk-num">1</span><span>미 연준(Fed)의 추가 금리 인상 가능성 및 매파적 의사록 공개로 인한 글로벌 긴축 공포</span></div><div class="risk-row"><span class="risk-num">2</span><span>트럼프 대통령의 연준 압박 및 2027년 통화정책 방향성을 둘러싼 예측 시장의 혼란</span></div><div class="risk-row"><span class="risk-num">3</span><span>브렌트유 급락 및 안전자산 선호 심리 변화에 따른 글로벌 자산 시장의 변동성 확대</span></div></div>
+<div class="section-label" style="margin-top:16px">📅 이벤트 트레이딩 아이디어</div>
+<div class="idea-card">
+  <div class="idea-card-head">
+    <span class="idea-sector">2027년 통화정책 전망 구체화</span>
+    <span class="idea-badge warn">2027년 1월 초</span>
+  </div>
+  <div class="idea-body">예측 시장의 금리 전망 분열에 따라 연초 연준 인사들의 발언과 경제 지표 발표에 연동된 변동성 장세 대비, 현금 비중 확대 및 헷지 전략 구사.</div>
+</div>
     <div style="font-size:10px;color:var(--t3);margin-top:16px;padding:8px;background:var(--card);border-radius:8px;">
       ⚠️ 본 내용은 AI 생성 정보로 투자 조언이 아닙니다. 실제 투자 결정은 본인 판단 하에 하세요.
     </div>
@@ -1571,13 +1637,13 @@ text-transform:none;letter-spacing:0;margin-bottom:10px}
 </div>
 
 <div class="footer-note">
-  2026년 12월 31일 목요일 · 00:22 생성<br>
+  2026년 12월 31일 목요일 · 10:48 생성<br>
   부동산 시세는 호갱노노·KB부동산에서 직접 확인 권장
 </div>
 
 <script>
 var MACRO_META={"kospi": {"name": "코스피", "color": "#ef4444", "rgb": "239,68,68", "pre": "", "suf": "", "dec": 2}, "kosdaq": {"name": "코스닥", "color": "#3b82f6", "rgb": "59,130,246", "pre": "", "suf": "", "dec": 2}, "sp500": {"name": "S&P 500", "color": "#15803D", "rgb": "21,128,61", "pre": "", "suf": "", "dec": 2}, "nasdaq": {"name": "나스닥 100", "color": "#1D4ED8", "rgb": "29,78,216", "pre": "", "suf": "", "dec": 2}, "dow": {"name": "다우존스", "color": "#7C3AED", "rgb": "124,58,237", "pre": "", "suf": "", "dec": 2}, "vix": {"name": "VIX", "color": "#B45309", "rgb": "180,83,9", "pre": "", "suf": "", "dec": 2}, "usdkrw": {"name": "USD/KRW", "color": "#ef4444", "rgb": "239,68,68", "pre": "", "suf": "원", "dec": 0}, "brent": {"name": "브렌트유", "color": "#f97316", "rgb": "249,115,22", "pre": "$", "suf": "", "dec": 1}, "wti": {"name": "WTI", "color": "#f97316", "rgb": "249,115,22", "pre": "$", "suf": "", "dec": 1}, "tnx": {"name": "미 10년물", "color": "#1D4ED8", "rgb": "29,78,216", "pre": "", "suf": "%", "dec": 2}, "gold": {"name": "금 선물", "color": "#B45309", "rgb": "180,83,9", "pre": "$", "suf": "", "dec": 0}, "dxy": {"name": "달러 인덱스", "color": "#7C3AED", "rgb": "124,58,237", "pre": "", "suf": "", "dec": 2}, "btc": {"name": "비트코인", "color": "#D97706", "rgb": "217,119,6", "pre": "$", "suf": "", "dec": 0}};
-var MACRO_HIST={"kospi": [{"time": "2026-12-09", "open": 5241.31, "high": 5309.76, "low": 5227.81, "close": 5260.88}, {"time": "2026-12-10", "open": 5424.23, "high": 5445.97, "low": 5292.49, "close": 5351.09}, {"time": "2026-12-11", "open": 5139.76, "high": 5192.66, "low": 5064.08, "close": 5064.32}, {"time": "2026-12-14", "open": 5163.16, "high": 5192.72, "low": 5115.62, "close": 5131.24}, {"time": "2026-12-15", "open": 5105.12, "high": 5105.4, "low": 4899.99, "close": 5010.04}, {"time": "2026-12-16", "open": 4883.31, "high": 5079.62, "low": 4862.12, "close": 5039.69}, {"time": "2026-12-17", "open": 5192.3, "high": 5192.3, "low": 5103.24, "close": 5153.66}, {"time": "2026-12-18", "open": 5145.57, "high": 5236.44, "low": 5113.76, "close": 5150.48}, {"time": "2026-12-21", "open": 5212.94, "high": 5305.79, "low": 5156.03, "close": 5290.34}, {"time": "2026-12-22", "open": 5261.63, "high": 5289.79, "low": 5152.49, "close": 5173.41}, {"time": "2026-12-23", "open": 5200.64, "high": 5312.77, "low": 5177.49, "close": 5223.44}, {"time": "2026-12-24", "open": 5293.32, "high": 5297.6, "low": 5230.48, "close": 5246.43}, {"time": "2026-12-28", "open": 5173.2, "high": 5234.55, "low": 5125.49, "close": 5139.09}, {"time": "2026-12-29", "open": 5181.18, "high": 5239.77, "low": 5172.13, "close": 5238.44}], "kosdaq": [{"time": "2026-12-09", "open": 721.78, "high": 735.4, "low": 715.51, "close": 724.63}, {"time": "2026-12-10", "open": 740.9, "high": 746.43, "low": 721.36, "close": 733.78}, {"time": "2026-12-11", "open": 709.22, "high": 721.08, "low": 702.59, "close": 707.88}, {"time": "2026-12-14", "open": 722.3, "high": 736.87, "low": 720.87, "close": 734.17}, {"time": "2026-12-15", "open": 735.38, "high": 740.66, "low": 715.98, "close": 740.52}, {"time": "2026-12-16", "open": 731.76, "high": 736.87, "low": 723.65, "close": 732.52}, {"time": "2026-12-17", "open": 741.91, "high": 745.21, "low": 735.24, "close": 743.46}, {"time": "2026-12-18", "open": 747.56, "high": 756.89, "low": 742.03, "close": 746.92}, {"time": "2026-12-21", "open": 756.89, "high": 765.96, "low": 755.03, "close": 759.19}, {"time": "2026-12-22", "open": 759.56, "high": 759.99, "low": 741.34, "close": 744.27}, {"time": "2026-12-23", "open": 745.65, "high": 747.13, "low": 732.85, "close": 740.53}, {"time": "2026-12-24", "open": 746.56, "high": 748.84, "low": 733.91, "close": 737.23}, {"time": "2026-12-28", "open": 730.41, "high": 745.32, "low": 725.46, "close": 737.7}, {"time": "2026-12-29", "open": 741.53, "high": 761.8, "low": 741.34, "close": 761.8}], "sp500": [{"time": "2026-12-10", "open": 7206.08, "high": 7266.13, "low": 7038.67, "close": 7046.57}, {"time": "2026-12-11", "open": 7035.73, "high": 7124.74, "low": 7029.13, "close": 7066.17}, {"time": "2026-12-14", "open": 7081.46, "high": 7126.6, "low": 6983.69, "close": 6984.58}, {"time": "2026-12-15", "open": 7019.08, "high": 7025.14, "low": 6893.32, "close": 6893.46}, {"time": "2026-12-16", "open": 6929.51, "high": 6993.77, "low": 6885.91, "close": 6974.08}, {"time": "2026-12-17", "open": 7055.47, "high": 7198.5, "low": 7055.47, "close": 7196.6}, {"time": "2026-12-18", "open": 7199.26, "high": 7317.13, "low": 7181.06, "close": 7301.33}, {"time": "2026-12-21", "open": 7345.25, "high": 7366.67, "low": 7316.62, "close": 7349.16}, {"time": "2026-12-22", "open": 7313.68, "high": 7322.54, "low": 7277.36, "close": 7318.07}, {"time": "2026-12-23", "open": 7316.93, "high": 7380.31, "low": 7301.82, "close": 7378.44}, {"time": "2026-12-24", "open": 7396.35, "high": 7436.59, "low": 7393.87, "close": 7430.93}, {"time": "2026-12-28", "open": 7395.0, "high": 7422.55, "low": 7379.1, "close": 7418.97}, {"time": "2026-12-29", "open": 7406.85, "high": 7418.03, "low": 7376.74, "close": 7393.4}, {"time": "2026-12-30", "open": 7397.32, "high": 7401.7, "low": 7387.72, "close": 7397.15}], "nasdaq": [{"time": "2026-12-10", "open": 26588.46, "high": 26995.0, "low": 25946.64, "close": 25980.12}, {"time": "2026-12-11", "open": 26015.51, "high": 26496.61, "low": 25946.83, "close": 26312.85}, {"time": "2026-12-14", "open": 26348.99, "high": 26700.72, "low": 25947.61, "close": 25951.63}, {"time": "2026-12-15", "open": 26196.82, "high": 26245.02, "low": 25725.86, "close": 25728.48}, {"time": "2026-12-16", "open": 26119.1, "high": 26359.29, "low": 25786.48, "close": 26252.68}, {"time": "2026-12-17", "open": 26744.61, "high": 27411.28, "low": 26715.66, "close": 27406.29}, {"time": "2026-12-18", "open": 27336.37, "high": 27838.79, "low": 27245.53, "close": 27826.76}, {"time": "2026-12-21", "open": 27916.17, "high": 28038.6, "low": 27682.31, "close": 27897.92}, {"time": "2026-12-22", "open": 27504.84, "high": 27551.22, "low": 27290.38, "close": 27528.26}, {"time": "2026-12-23", "open": 27488.59, "high": 27879.91, "low": 27413.82, "close": 27865.04}, {"time": "2026-12-24", "open": 27945.75, "high": 28118.45, "low": 27938.34, "close": 28003.51}, {"time": "2026-12-28", "open": 27814.03, "high": 27949.28, "low": 27651.71, "close": 27924.63}, {"time": "2026-12-29", "open": 27864.54, "high": 27943.5, "low": 27697.76, "close": 27755.77}, {"time": "2026-12-30", "open": 27832.73, "high": 27887.64, "low": 27769.87, "close": 27836.47}], "dow": [{"time": "2026-12-10", "open": 50310.74, "high": 50480.35, "low": 49106.27, "close": 49148.59}, {"time": "2026-12-11", "open": 48968.95, "high": 49501.76, "low": 48968.95, "close": 48993.88}, {"time": "2026-12-14", "open": 49018.96, "high": 49144.18, "low": 48495.06, "close": 48499.55}, {"time": "2026-12-15", "open": 48584.2, "high": 48714.05, "low": 47706.92, "close": 47713.51}, {"time": "2026-12-16", "open": 47767.64, "high": 48094.78, "low": 47513.97, "close": 47916.42}, {"time": "2026-12-17", "open": 48230.27, "high": 48985.3, "low": 48154.67, "close": 48973.79}, {"time": "2026-12-18", "open": 49158.93, "high": 49850.11, "low": 49019.63, "close": 49574.63}, {"time": "2026-12-21", "open": 49717.33, "high": 49931.82, "low": 49654.39, "close": 49799.83}, {"time": "2026-12-22", "open": 49787.29, "high": 49907.04, "low": 49585.4, "close": 49781.23}, {"time": "2026-12-23", "open": 49840.13, "high": 50118.84, "low": 49794.08, "close": 50106.46}, {"time": "2026-12-24", "open": 50234.93, "high": 50554.51, "low": 50223.47, "close": 50539.15}, {"time": "2026-12-28", "open": 50455.94, "high": 50549.64, "low": 50309.73, "close": 50481.92}, {"time": "2026-12-29", "open": 50456.11, "high": 50584.99, "low": 50344.04, "close": 50455.94}, {"time": "2026-12-30", "open": 50448.66, "high": 50495.69, "low": 50322.36, "close": 50426.81}], "vix": [{"time": "2026-12-10", "open": 21.7, "high": 26.53, "low": 19.89, "close": 26.23}, {"time": "2026-12-11", "open": 27.37, "high": 27.95, "low": 22.68, "close": 23.25}, {"time": "2026-12-14", "open": 22.55, "high": 25.3, "low": 21.97, "close": 24.61}, {"time": "2026-12-15", "open": 23.74, "high": 25.57, "low": 22.82, "close": 25.4}, {"time": "2026-12-16", "open": 24.42, "high": 25.36, "low": 23.23, "close": 23.77}, {"time": "2026-12-17", "open": 22.76, "high": 22.76, "low": 20.05, "close": 20.38}, {"time": "2026-12-18", "open": 21.19, "high": 21.19, "low": 17.15, "close": 17.39}, {"time": "2026-12-21", "open": 17.74, "high": 17.94, "low": 16.85, "close": 17.0}, {"time": "2026-12-22", "open": 17.5, "high": 18.22, "low": 17.08, "close": 17.35}, {"time": "2026-12-23", "open": 17.26, "high": 17.5, "low": 15.68, "close": 15.68}, {"time": "2026-12-24", "open": 15.68, "high": 15.69, "low": 14.69, "close": 14.82}, {"time": "2026-12-28", "open": 17.14, "high": 17.29, "low": 15.42, "close": 15.43}, {"time": "2026-12-29", "open": 15.55, "high": 16.06, "low": 15.41, "close": 15.55}, {"time": "2026-12-30", "open": 15.78, "high": 15.85, "low": 15.43, "close": 15.51}], "usdkrw": [{"time": "2026-12-10", "open": 1317.0, "high": 1332.0, "low": 1315.0, "close": 1317.0}, {"time": "2026-12-11", "open": 1328.0, "high": 1335.0, "low": 1322.0, "close": 1326.0}, {"time": "2026-12-14", "open": 1323.0, "high": 1328.0, "low": 1318.0, "close": 1323.0}, {"time": "2026-12-15", "open": 1323.0, "high": 1345.0, "low": 1323.0, "close": 1323.0}, {"time": "2026-12-16", "open": 1344.0, "high": 1359.0, "low": 1343.0, "close": 1341.0}, {"time": "2026-12-17", "open": 1350.0, "high": 1353.0, "low": 1342.0, "close": 1353.0}, {"time": "2026-12-18", "open": 1339.0, "high": 1349.0, "low": 1335.0, "close": 1339.0}, {"time": "2026-12-21", "open": 1340.0, "high": 1342.0, "low": 1331.0, "close": 1342.0}, {"time": "2026-12-22", "open": 1332.0, "high": 1343.0, "low": 1332.0, "close": 1332.0}, {"time": "2026-12-23", "open": 1336.0, "high": 1340.0, "low": 1334.0, "close": 1336.0}, {"time": "2026-12-24", "open": 1336.0, "high": 1338.0, "low": 1331.0, "close": 1336.0}, {"time": "2026-12-28", "open": 1334.0, "high": 1341.0, "low": 1333.0, "close": 1333.0}, {"time": "2026-12-29", "open": 1337.0, "high": 1337.0, "low": 1328.0, "close": 1337.0}, {"time": "2026-12-30", "open": 1331.0, "high": 1338.0, "low": 1328.0, "close": 1334.0}], "brent": [{"time": "2026-12-10", "open": 90.1, "high": 90.8, "low": 88.9, "close": 90.2}, {"time": "2026-12-11", "open": 89.4, "high": 89.5, "low": 83.7, "close": 84.8}, {"time": "2026-12-14", "open": 84.5, "high": 86.2, "low": 84.4, "close": 84.8}, {"time": "2026-12-15", "open": 84.4, "high": 85.2, "low": 82.6, "close": 83.2}, {"time": "2026-12-16", "open": 83.4, "high": 86.7, "low": 83.1, "close": 86.2}, {"time": "2026-12-17", "open": 86.5, "high": 89.7, "low": 86.4, "close": 89.7}, {"time": "2026-12-18", "open": 89.1, "high": 90.7, "low": 88.5, "close": 90.0}, {"time": "2026-12-21", "open": 90.7, "high": 91.0, "low": 89.4, "close": 90.6}, {"time": "2026-12-22", "open": 90.8, "high": 94.2, "low": 90.1, "close": 93.9}, {"time": "2026-12-23", "open": 93.9, "high": 93.9, "low": 90.2, "close": 90.7}, {"time": "2026-12-24", "open": 90.5, "high": 90.9, "low": 89.5, "close": 90.8}, {"time": "2026-12-28", "open": 90.7, "high": 91.9, "low": 89.4, "close": 90.2}, {"time": "2026-12-29", "open": 90.7, "high": 91.3, "low": 89.0, "close": 89.4}, {"time": "2026-12-30", "open": 87.0, "high": 87.1, "low": 84.8, "close": 84.9}], "wti": [{"time": "2026-12-10", "open": 82.4, "high": 83.1, "low": 81.2, "close": 81.9}, {"time": "2026-12-11", "open": 81.4, "high": 81.4, "low": 75.7, "close": 77.2}, {"time": "2026-12-14", "open": 76.8, "high": 78.5, "low": 76.8, "close": 77.5}, {"time": "2026-12-15", "open": 77.4, "high": 78.1, "low": 75.6, "close": 76.1}, {"time": "2026-12-16", "open": 76.1, "high": 78.9, "low": 75.8, "close": 78.3}, {"time": "2026-12-17", "open": 78.7, "high": 82.1, "low": 78.6, "close": 81.5}, {"time": "2026-12-18", "open": 81.2, "high": 82.2, "low": 80.4, "close": 81.2}, {"time": "2026-12-21", "open": 81.6, "high": 82.7, "low": 81.0, "close": 81.9}, {"time": "2026-12-22", "open": 81.8, "high": 85.1, "low": 81.2, "close": 84.3}, {"time": "2026-12-23", "open": 84.4, "high": 84.5, "low": 80.6, "close": 81.3}, {"time": "2026-12-24", "open": 81.2, "high": 81.4, "low": 80.2, "close": 80.9}, {"time": "2026-12-28", "open": 80.9, "high": 82.2, "low": 79.3, "close": 79.9}, {"time": "2026-12-29", "open": 80.1, "high": 81.2, "low": 78.7, "close": 78.9}, {"time": "2026-12-30", "open": 78.8, "high": 78.8, "low": 76.6, "close": 76.8}], "tnx": [{"time": "2026-12-10", "open": 4.96, "high": 4.99, "low": 4.91, "close": 4.93}, {"time": "2026-12-11", "open": 4.91, "high": 4.91, "low": 4.85, "close": 4.88}, {"time": "2026-12-14", "open": 4.88, "high": 4.9, "low": 4.84, "close": 4.86}, {"time": "2026-12-15", "open": 4.87, "high": 4.88, "low": 4.82, "close": 4.84}, {"time": "2026-12-16", "open": 4.87, "high": 4.91, "low": 4.85, "close": 4.89}, {"time": "2026-12-17", "open": 4.95, "high": 4.98, "low": 4.94, "close": 4.97}, {"time": "2026-12-18", "open": 4.98, "high": 4.99, "low": 4.97, "close": 4.98}, {"time": "2026-12-21", "open": 5.01, "high": 5.03, "low": 5.0, "close": 5.01}, {"time": "2026-12-22", "open": 5.02, "high": 5.03, "low": 5.0, "close": 5.01}, {"time": "2026-12-23", "open": 5.02, "high": 5.04, "low": 5.01, "close": 5.03}, {"time": "2026-12-24", "open": 5.03, "high": 5.04, "low": 5.02, "close": 5.03}, {"time": "2026-12-28", "open": 5.02, "high": 5.05, "low": 5.01, "close": 5.04}, {"time": "2026-12-29", "open": 5.06, "high": 5.08, "low": 5.05, "close": 5.06}, {"time": "2026-12-30", "open": 5.09, "high": 5.09, "low": 5.06, "close": 5.06}], "gold": [{"time": "2026-12-10", "open": 3858.0, "high": 3867.0, "low": 3703.0, "close": 3746.0}, {"time": "2026-12-11", "open": 3705.0, "high": 3763.0, "low": 3662.0, "close": 3744.0}, {"time": "2026-12-14", "open": 3756.0, "high": 3770.0, "low": 3676.0, "close": 3690.0}, {"time": "2026-12-15", "open": 3686.0, "high": 3748.0, "low": 3673.0, "close": 3738.0}, {"time": "2026-12-16", "open": 3725.0, "high": 3727.0, "low": 3633.0, "close": 3639.0}, {"time": "2026-12-17", "open": 3676.0, "high": 3739.0, "low": 3671.0, "close": 3735.0}, {"time": "2026-12-18", "open": 3718.0, "high": 3732.0, "low": 3644.0, "close": 3678.0}, {"time": "2026-12-21", "open": 3678.0, "high": 3708.0, "low": 3629.0, "close": 3636.0}, {"time": "2026-12-22", "open": 3636.0, "high": 3646.0, "low": 3584.0, "close": 3607.0}, {"time": "2026-12-23", "open": 3616.0, "high": 3642.0, "low": 3582.0, "close": 3619.0}, {"time": "2026-12-24", "open": 3642.0, "high": 3678.0, "low": 3621.0, "close": 3647.0}, {"time": "2026-12-28", "open": 3660.0, "high": 3660.0, "low": 3594.0, "close": 3603.0}, {"time": "2026-12-29", "open": 3609.0, "high": 3638.0, "low": 3550.0, "close": 3564.0}, {"time": "2026-12-30", "open": 3559.0, "high": 3583.0, "low": 3532.0, "close": 3562.0}], "dxy": [{"time": "2026-12-10", "open": 104.7, "high": 105.76, "low": 104.44, "close": 105.67}, {"time": "2026-12-11", "open": 105.63, "high": 105.7, "low": 104.95, "close": 105.51}, {"time": "2026-12-14", "open": 105.49, "high": 105.96, "low": 105.45, "close": 105.92}, {"time": "2026-12-15", "open": 105.96, "high": 106.11, "low": 105.67, "close": 105.72}, {"time": "2026-12-16", "open": 105.82, "high": 106.65, "low": 105.8, "close": 106.62}, {"time": "2026-12-17", "open": 106.55, "high": 106.57, "low": 106.01, "close": 106.05}, {"time": "2026-12-18", "open": 106.05, "high": 106.47, "low": 105.81, "close": 106.29}, {"time": "2026-12-21", "open": 106.43, "high": 106.43, "low": 106.05, "close": 106.16}, {"time": "2026-12-22", "open": 106.18, "high": 106.35, "low": 106.0, "close": 106.11}, {"time": "2026-12-23", "open": 106.13, "high": 106.48, "low": 105.97, "close": 106.37}, {"time": "2026-12-24", "open": 106.33, "high": 106.36, "low": 105.97, "close": 106.06}, {"time": "2026-12-28", "open": 106.15, "high": 106.48, "low": 106.06, "close": 106.4}, {"time": "2026-12-29", "open": 106.36, "high": 106.83, "low": 106.27, "close": 106.81}, {"time": "2026-12-30", "open": 106.77, "high": 107.02, "low": 106.7, "close": 106.86}], "btc": [{"time": "2026-12-17", "open": 43989.0, "high": 46441.0, "low": 43819.0, "close": 44773.0}, {"time": "2026-12-18", "open": 44773.0, "high": 46154.0, "low": 43818.0, "close": 45703.0}, {"time": "2026-12-19", "open": 45703.0, "high": 47420.0, "low": 45678.0, "close": 47047.0}, {"time": "2026-12-20", "open": 47047.0, "high": 47361.0, "low": 45712.0, "close": 46406.0}, {"time": "2026-12-21", "open": 46406.0, "high": 46439.0, "low": 44472.0, "close": 44984.0}, {"time": "2026-12-22", "open": 44984.0, "high": 49483.0, "low": 44620.0, "close": 47984.0}, {"time": "2026-12-23", "open": 47984.0, "high": 48069.0, "low": 46096.0, "close": 46999.0}, {"time": "2026-12-24", "open": 46999.0, "high": 49911.0, "low": 46879.0, "close": 49187.0}, {"time": "2026-12-25", "open": 49187.0, "high": 50651.0, "low": 49086.0, "close": 49856.0}, {"time": "2026-12-26", "open": 49856.0, "high": 50077.0, "low": 48648.0, "close": 49298.0}, {"time": "2026-12-27", "open": 49298.0, "high": 50280.0, "low": 48912.0, "close": 49237.0}, {"time": "2026-12-28", "open": 49237.0, "high": 49388.0, "low": 47682.0, "close": 48965.0}, {"time": "2026-12-29", "open": 48965.0, "high": 49234.0, "low": 47690.0, "close": 48033.0}, {"time": "2026-12-30", "open": 48034.0, "high": 49125.0, "low": 47681.0, "close": 48958.0}]};
+var MACRO_HIST={"kospi": [{"time": "2026-12-09", "open": 5241.31, "high": 5309.76, "low": 5227.81, "close": 5260.88}, {"time": "2026-12-10", "open": 5424.23, "high": 5445.97, "low": 5292.49, "close": 5351.09}, {"time": "2026-12-11", "open": 5139.76, "high": 5192.66, "low": 5064.08, "close": 5064.32}, {"time": "2026-12-14", "open": 5163.16, "high": 5192.72, "low": 5115.62, "close": 5131.24}, {"time": "2026-12-15", "open": 5105.12, "high": 5105.4, "low": 4899.99, "close": 5010.04}, {"time": "2026-12-16", "open": 4883.31, "high": 5079.62, "low": 4862.12, "close": 5039.69}, {"time": "2026-12-17", "open": 5192.3, "high": 5192.3, "low": 5103.24, "close": 5153.66}, {"time": "2026-12-18", "open": 5145.57, "high": 5236.44, "low": 5113.76, "close": 5150.48}, {"time": "2026-12-21", "open": 5212.94, "high": 5305.79, "low": 5156.03, "close": 5290.34}, {"time": "2026-12-22", "open": 5261.63, "high": 5289.79, "low": 5152.49, "close": 5173.41}, {"time": "2026-12-23", "open": 5200.64, "high": 5312.77, "low": 5177.49, "close": 5223.44}, {"time": "2026-12-24", "open": 5293.32, "high": 5297.6, "low": 5230.48, "close": 5246.43}, {"time": "2026-12-28", "open": 5173.2, "high": 5234.55, "low": 5125.49, "close": 5139.09}, {"time": "2026-12-29", "open": 5181.18, "high": 5239.77, "low": 5172.13, "close": 5238.44}], "kosdaq": [{"time": "2026-12-09", "open": 721.78, "high": 735.4, "low": 715.51, "close": 724.63}, {"time": "2026-12-10", "open": 740.9, "high": 746.43, "low": 721.36, "close": 733.78}, {"time": "2026-12-11", "open": 709.22, "high": 721.08, "low": 702.59, "close": 707.88}, {"time": "2026-12-14", "open": 722.3, "high": 736.87, "low": 720.87, "close": 734.17}, {"time": "2026-12-15", "open": 735.38, "high": 740.66, "low": 715.98, "close": 740.52}, {"time": "2026-12-16", "open": 731.76, "high": 736.87, "low": 723.65, "close": 732.52}, {"time": "2026-12-17", "open": 741.91, "high": 745.21, "low": 735.24, "close": 743.46}, {"time": "2026-12-18", "open": 747.56, "high": 756.89, "low": 742.03, "close": 746.92}, {"time": "2026-12-21", "open": 756.89, "high": 765.96, "low": 755.03, "close": 759.19}, {"time": "2026-12-22", "open": 759.56, "high": 759.99, "low": 741.34, "close": 744.27}, {"time": "2026-12-23", "open": 745.65, "high": 747.13, "low": 732.85, "close": 740.53}, {"time": "2026-12-24", "open": 746.56, "high": 748.84, "low": 733.91, "close": 737.23}, {"time": "2026-12-28", "open": 730.41, "high": 745.32, "low": 725.46, "close": 737.7}, {"time": "2026-12-29", "open": 741.53, "high": 761.8, "low": 741.34, "close": 761.8}], "sp500": [{"time": "2026-12-10", "open": 7206.08, "high": 7266.13, "low": 7038.67, "close": 7046.57}, {"time": "2026-12-11", "open": 7035.73, "high": 7124.74, "low": 7029.13, "close": 7066.17}, {"time": "2026-12-14", "open": 7081.46, "high": 7126.6, "low": 6983.69, "close": 6984.58}, {"time": "2026-12-15", "open": 7019.08, "high": 7025.14, "low": 6893.32, "close": 6893.46}, {"time": "2026-12-16", "open": 6929.51, "high": 6993.77, "low": 6885.91, "close": 6974.08}, {"time": "2026-12-17", "open": 7055.47, "high": 7198.5, "low": 7055.47, "close": 7196.6}, {"time": "2026-12-18", "open": 7199.26, "high": 7317.13, "low": 7181.06, "close": 7301.33}, {"time": "2026-12-21", "open": 7345.25, "high": 7366.67, "low": 7316.62, "close": 7349.16}, {"time": "2026-12-22", "open": 7313.68, "high": 7322.54, "low": 7277.36, "close": 7318.07}, {"time": "2026-12-23", "open": 7316.93, "high": 7380.31, "low": 7301.82, "close": 7378.44}, {"time": "2026-12-24", "open": 7396.35, "high": 7436.59, "low": 7393.87, "close": 7430.93}, {"time": "2026-12-28", "open": 7395.0, "high": 7422.55, "low": 7379.1, "close": 7418.97}, {"time": "2026-12-29", "open": 7406.85, "high": 7418.03, "low": 7376.74, "close": 7393.4}, {"time": "2026-12-30", "open": 7397.32, "high": 7401.7, "low": 7300.64, "close": 7331.44}], "nasdaq": [{"time": "2026-12-10", "open": 26588.46, "high": 26995.0, "low": 25946.64, "close": 25980.12}, {"time": "2026-12-11", "open": 26015.51, "high": 26496.61, "low": 25946.83, "close": 26312.85}, {"time": "2026-12-14", "open": 26348.99, "high": 26700.72, "low": 25947.61, "close": 25951.63}, {"time": "2026-12-15", "open": 26196.82, "high": 26245.02, "low": 25725.86, "close": 25728.48}, {"time": "2026-12-16", "open": 26119.1, "high": 26359.29, "low": 25786.48, "close": 26252.68}, {"time": "2026-12-17", "open": 26744.61, "high": 27411.28, "low": 26715.66, "close": 27406.29}, {"time": "2026-12-18", "open": 27336.37, "high": 27838.79, "low": 27245.53, "close": 27826.76}, {"time": "2026-12-21", "open": 27916.17, "high": 28038.6, "low": 27682.31, "close": 27897.92}, {"time": "2026-12-22", "open": 27504.84, "high": 27551.22, "low": 27290.38, "close": 27528.26}, {"time": "2026-12-23", "open": 27488.59, "high": 27879.91, "low": 27413.82, "close": 27865.04}, {"time": "2026-12-24", "open": 27945.75, "high": 28118.45, "low": 27938.34, "close": 28003.51}, {"time": "2026-12-28", "open": 27814.03, "high": 27949.28, "low": 27651.71, "close": 27924.63}, {"time": "2026-12-29", "open": 27864.54, "high": 27943.5, "low": 27697.76, "close": 27755.77}, {"time": "2026-12-30", "open": 27832.73, "high": 27887.64, "low": 27374.35, "close": 27555.18}], "dow": [{"time": "2026-12-10", "open": 50310.74, "high": 50480.35, "low": 49106.27, "close": 49148.59}, {"time": "2026-12-11", "open": 48968.95, "high": 49501.76, "low": 48968.95, "close": 48993.88}, {"time": "2026-12-14", "open": 49018.96, "high": 49144.18, "low": 48495.06, "close": 48499.55}, {"time": "2026-12-15", "open": 48584.2, "high": 48714.05, "low": 47706.92, "close": 47713.51}, {"time": "2026-12-16", "open": 47767.64, "high": 48094.78, "low": 47513.97, "close": 47916.42}, {"time": "2026-12-17", "open": 48230.27, "high": 48985.3, "low": 48154.67, "close": 48973.79}, {"time": "2026-12-18", "open": 49158.93, "high": 49850.11, "low": 49019.63, "close": 49574.63}, {"time": "2026-12-21", "open": 49717.33, "high": 49931.82, "low": 49654.39, "close": 49799.83}, {"time": "2026-12-22", "open": 49787.29, "high": 49907.04, "low": 49585.4, "close": 49781.23}, {"time": "2026-12-23", "open": 49840.13, "high": 50118.84, "low": 49794.08, "close": 50106.46}, {"time": "2026-12-24", "open": 50234.93, "high": 50554.51, "low": 50223.47, "close": 50539.15}, {"time": "2026-12-28", "open": 50455.94, "high": 50549.64, "low": 50309.73, "close": 50481.92}, {"time": "2026-12-29", "open": 50456.11, "high": 50584.99, "low": 50344.04, "close": 50455.94}, {"time": "2026-12-30", "open": 50448.66, "high": 50495.69, "low": 49858.83, "close": 49962.51}], "vix": [{"time": "2026-12-10", "open": 21.7, "high": 26.53, "low": 19.89, "close": 26.23}, {"time": "2026-12-11", "open": 27.37, "high": 27.95, "low": 22.68, "close": 23.25}, {"time": "2026-12-14", "open": 22.55, "high": 25.3, "low": 21.97, "close": 24.61}, {"time": "2026-12-15", "open": 23.74, "high": 25.57, "low": 22.82, "close": 25.4}, {"time": "2026-12-16", "open": 24.42, "high": 25.36, "low": 23.23, "close": 23.77}, {"time": "2026-12-17", "open": 22.76, "high": 22.76, "low": 20.05, "close": 20.38}, {"time": "2026-12-18", "open": 21.19, "high": 21.19, "low": 17.15, "close": 17.39}, {"time": "2026-12-21", "open": 17.74, "high": 17.94, "low": 16.85, "close": 17.0}, {"time": "2026-12-22", "open": 17.5, "high": 18.22, "low": 17.08, "close": 17.35}, {"time": "2026-12-23", "open": 17.26, "high": 17.5, "low": 15.68, "close": 15.68}, {"time": "2026-12-24", "open": 15.68, "high": 15.69, "low": 14.69, "close": 14.82}, {"time": "2026-12-28", "open": 17.14, "high": 17.29, "low": 15.42, "close": 15.43}, {"time": "2026-12-29", "open": 15.55, "high": 16.06, "low": 15.41, "close": 15.55}, {"time": "2026-12-30", "open": 15.78, "high": 17.51, "low": 15.34, "close": 16.82}], "usdkrw": [{"time": "2026-12-11", "open": 1328.0, "high": 1335.0, "low": 1322.0, "close": 1326.0}, {"time": "2026-12-14", "open": 1323.0, "high": 1328.0, "low": 1318.0, "close": 1323.0}, {"time": "2026-12-15", "open": 1323.0, "high": 1345.0, "low": 1323.0, "close": 1323.0}, {"time": "2026-12-16", "open": 1344.0, "high": 1359.0, "low": 1343.0, "close": 1341.0}, {"time": "2026-12-17", "open": 1350.0, "high": 1353.0, "low": 1342.0, "close": 1353.0}, {"time": "2026-12-18", "open": 1339.0, "high": 1349.0, "low": 1335.0, "close": 1339.0}, {"time": "2026-12-21", "open": 1340.0, "high": 1342.0, "low": 1331.0, "close": 1342.0}, {"time": "2026-12-22", "open": 1332.0, "high": 1343.0, "low": 1332.0, "close": 1332.0}, {"time": "2026-12-23", "open": 1336.0, "high": 1340.0, "low": 1334.0, "close": 1336.0}, {"time": "2026-12-24", "open": 1336.0, "high": 1338.0, "low": 1331.0, "close": 1336.0}, {"time": "2026-12-28", "open": 1334.0, "high": 1341.0, "low": 1333.0, "close": 1333.0}, {"time": "2026-12-29", "open": 1337.0, "high": 1337.0, "low": 1328.0, "close": 1337.0}, {"time": "2026-12-30", "open": 1330.0, "high": 1338.0, "low": 1326.0, "close": 1331.0}, {"time": "2026-12-31", "open": 1335.0, "high": 1336.0, "low": 1330.0, "close": 1333.0}], "brent": [{"time": "2026-12-10", "open": 90.1, "high": 90.8, "low": 88.9, "close": 90.2}, {"time": "2026-12-11", "open": 89.4, "high": 89.5, "low": 83.7, "close": 84.8}, {"time": "2026-12-14", "open": 84.5, "high": 86.2, "low": 84.4, "close": 84.8}, {"time": "2026-12-15", "open": 84.4, "high": 85.2, "low": 82.6, "close": 83.2}, {"time": "2026-12-16", "open": 83.4, "high": 86.7, "low": 83.1, "close": 86.2}, {"time": "2026-12-17", "open": 86.5, "high": 89.7, "low": 86.4, "close": 89.7}, {"time": "2026-12-18", "open": 89.1, "high": 90.7, "low": 88.5, "close": 90.0}, {"time": "2026-12-21", "open": 90.7, "high": 91.0, "low": 89.4, "close": 90.6}, {"time": "2026-12-22", "open": 90.8, "high": 94.2, "low": 90.1, "close": 93.9}, {"time": "2026-12-23", "open": 93.9, "high": 93.9, "low": 90.2, "close": 90.7}, {"time": "2026-12-24", "open": 90.5, "high": 90.9, "low": 89.5, "close": 90.8}, {"time": "2026-12-28", "open": 90.7, "high": 91.9, "low": 89.4, "close": 90.2}, {"time": "2026-12-29", "open": 90.7, "high": 91.3, "low": 89.0, "close": 89.4}, {"time": "2026-12-30", "open": 0.0, "high": 0.0, "low": 0.0, "close": 85.9}], "wti": [{"time": "2026-12-10", "open": 82.4, "high": 83.1, "low": 81.2, "close": 81.9}, {"time": "2026-12-11", "open": 81.4, "high": 81.4, "low": 75.7, "close": 77.2}, {"time": "2026-12-14", "open": 76.8, "high": 78.5, "low": 76.8, "close": 77.5}, {"time": "2026-12-15", "open": 77.4, "high": 78.1, "low": 75.6, "close": 76.1}, {"time": "2026-12-16", "open": 76.1, "high": 78.9, "low": 75.8, "close": 78.3}, {"time": "2026-12-17", "open": 78.7, "high": 82.1, "low": 78.6, "close": 81.5}, {"time": "2026-12-18", "open": 81.2, "high": 82.2, "low": 80.4, "close": 81.2}, {"time": "2026-12-21", "open": 81.6, "high": 82.7, "low": 81.0, "close": 81.9}, {"time": "2026-12-22", "open": 81.8, "high": 85.1, "low": 81.2, "close": 84.3}, {"time": "2026-12-23", "open": 84.4, "high": 84.5, "low": 80.6, "close": 81.3}, {"time": "2026-12-24", "open": 81.2, "high": 81.4, "low": 80.2, "close": 80.9}, {"time": "2026-12-28", "open": 80.9, "high": 82.2, "low": 79.3, "close": 79.9}, {"time": "2026-12-29", "open": 80.1, "high": 81.2, "low": 78.7, "close": 78.9}, {"time": "2026-12-30", "open": 0.0, "high": 0.0, "low": 0.0, "close": 77.7}], "tnx": [{"time": "2026-12-10", "open": 4.96, "high": 4.99, "low": 4.91, "close": 4.93}, {"time": "2026-12-11", "open": 4.91, "high": 4.91, "low": 4.85, "close": 4.88}, {"time": "2026-12-14", "open": 4.88, "high": 4.9, "low": 4.84, "close": 4.86}, {"time": "2026-12-15", "open": 4.87, "high": 4.88, "low": 4.82, "close": 4.84}, {"time": "2026-12-16", "open": 4.87, "high": 4.91, "low": 4.85, "close": 4.89}, {"time": "2026-12-17", "open": 4.95, "high": 4.98, "low": 4.94, "close": 4.97}, {"time": "2026-12-18", "open": 4.98, "high": 4.99, "low": 4.97, "close": 4.98}, {"time": "2026-12-21", "open": 5.01, "high": 5.03, "low": 5.0, "close": 5.01}, {"time": "2026-12-22", "open": 5.02, "high": 5.03, "low": 5.0, "close": 5.01}, {"time": "2026-12-23", "open": 5.02, "high": 5.04, "low": 5.01, "close": 5.03}, {"time": "2026-12-24", "open": 5.03, "high": 5.04, "low": 5.02, "close": 5.03}, {"time": "2026-12-28", "open": 5.02, "high": 5.05, "low": 5.01, "close": 5.04}, {"time": "2026-12-29", "open": 5.06, "high": 5.08, "low": 5.05, "close": 5.06}, {"time": "2026-12-30", "open": 5.09, "high": 5.09, "low": 5.05, "close": 5.06}], "gold": [{"time": "2026-12-10", "open": 3858.0, "high": 3867.0, "low": 3703.0, "close": 3746.0}, {"time": "2026-12-11", "open": 3705.0, "high": 3763.0, "low": 3662.0, "close": 3744.0}, {"time": "2026-12-14", "open": 3756.0, "high": 3770.0, "low": 3676.0, "close": 3690.0}, {"time": "2026-12-15", "open": 3686.0, "high": 3748.0, "low": 3673.0, "close": 3738.0}, {"time": "2026-12-16", "open": 3725.0, "high": 3727.0, "low": 3633.0, "close": 3639.0}, {"time": "2026-12-17", "open": 3676.0, "high": 3739.0, "low": 3671.0, "close": 3735.0}, {"time": "2026-12-18", "open": 3718.0, "high": 3732.0, "low": 3644.0, "close": 3678.0}, {"time": "2026-12-21", "open": 3678.0, "high": 3708.0, "low": 3629.0, "close": 3636.0}, {"time": "2026-12-22", "open": 3636.0, "high": 3646.0, "low": 3584.0, "close": 3607.0}, {"time": "2026-12-23", "open": 3616.0, "high": 3642.0, "low": 3582.0, "close": 3619.0}, {"time": "2026-12-24", "open": 3642.0, "high": 3678.0, "low": 3621.0, "close": 3647.0}, {"time": "2026-12-28", "open": 3660.0, "high": 3660.0, "low": 3594.0, "close": 3603.0}, {"time": "2026-12-29", "open": 3609.0, "high": 3638.0, "low": 3550.0, "close": 3564.0}, {"time": "2026-12-30", "open": 0.0, "high": 0.0, "low": 0.0, "close": 3522.0}], "dxy": [{"time": "2026-12-10", "open": 104.7, "high": 105.76, "low": 104.44, "close": 105.67}, {"time": "2026-12-11", "open": 105.63, "high": 105.7, "low": 104.95, "close": 105.51}, {"time": "2026-12-14", "open": 105.49, "high": 105.96, "low": 105.45, "close": 105.92}, {"time": "2026-12-15", "open": 105.96, "high": 106.11, "low": 105.67, "close": 105.72}, {"time": "2026-12-16", "open": 105.82, "high": 106.65, "low": 105.8, "close": 106.62}, {"time": "2026-12-17", "open": 106.55, "high": 106.57, "low": 106.01, "close": 106.05}, {"time": "2026-12-18", "open": 106.05, "high": 106.47, "low": 105.81, "close": 106.29}, {"time": "2026-12-21", "open": 106.43, "high": 106.43, "low": 106.05, "close": 106.16}, {"time": "2026-12-22", "open": 106.18, "high": 106.35, "low": 106.0, "close": 106.11}, {"time": "2026-12-23", "open": 106.13, "high": 106.48, "low": 105.97, "close": 106.37}, {"time": "2026-12-24", "open": 106.33, "high": 106.36, "low": 105.97, "close": 106.06}, {"time": "2026-12-28", "open": 106.15, "high": 106.48, "low": 106.06, "close": 106.4}, {"time": "2026-12-29", "open": 106.36, "high": 106.83, "low": 106.27, "close": 106.81}, {"time": "2026-12-30", "open": 106.95, "high": 107.0, "low": 106.94, "close": 106.98}], "btc": [{"time": "2026-12-17", "open": 43989.0, "high": 46441.0, "low": 43819.0, "close": 44773.0}, {"time": "2026-12-18", "open": 44773.0, "high": 46154.0, "low": 43818.0, "close": 45703.0}, {"time": "2026-12-19", "open": 45703.0, "high": 47420.0, "low": 45678.0, "close": 47047.0}, {"time": "2026-12-20", "open": 47047.0, "high": 47361.0, "low": 45712.0, "close": 46406.0}, {"time": "2026-12-21", "open": 46406.0, "high": 46439.0, "low": 44472.0, "close": 44984.0}, {"time": "2026-12-22", "open": 44984.0, "high": 49483.0, "low": 44620.0, "close": 47984.0}, {"time": "2026-12-23", "open": 47984.0, "high": 48069.0, "low": 46096.0, "close": 46999.0}, {"time": "2026-12-24", "open": 46999.0, "high": 49911.0, "low": 46879.0, "close": 49187.0}, {"time": "2026-12-25", "open": 49187.0, "high": 50651.0, "low": 49086.0, "close": 49856.0}, {"time": "2026-12-26", "open": 49856.0, "high": 50077.0, "low": 48648.0, "close": 49298.0}, {"time": "2026-12-27", "open": 49298.0, "high": 50280.0, "low": 48912.0, "close": 49237.0}, {"time": "2026-12-28", "open": 49237.0, "high": 49388.0, "low": 47682.0, "close": 48965.0}, {"time": "2026-12-29", "open": 48965.0, "high": 49234.0, "low": 47690.0, "close": 48033.0}, {"time": "2026-12-31", "open": 49941.0, "high": 51567.0, "low": 49927.0, "close": 50730.0}]};
 function showMacroChart(k){
   var m=MACRO_META[k],vals=MACRO_HIST[k]||[];
   if(!m)return;
@@ -1628,7 +1694,7 @@ function closeMacroChart(){
 }
 var _tabTitles={dom:'📈 국내 주식',us:'🌐 해외',re:'🏠 부동산',hot:'🔥 핫이슈',cal:'📅 주요 일정',watch:'📊 관심 종목',etf:'📦 ETF',ai:'💡 AI 투자 아이디어',sub:'📝 영상분석',tech:'📉 기술적 분석'};
 var _WORKER='https://dashboard-trigger.mamibj112.workers.dev';
-var WATCHLIST=[{"ticker": "SNDK", "name": "샌디스크", "market": "US", "price": 86.75, "change": 0.23, "change_pct": 0.27, "currency": "USD", "market_cap": "$98.8B", "ev": "$93.5B", "pe": 5.81, "forward_pe": 2.46, "pb": 5.51, "ps": 3.41, "peg": null, "ev_ebitda": 4.41, "eps": 14.95, "shares_out": "$1.1B", "float_shares": "$1.1B", "revenue": "$29.0B", "net_income": "$19.4B", "op_margin": 72.68, "profit_margin": 67.04, "gross_margin": 79.95, "roe": 141.17, "roa": 68.29, "roic": null, "rev_growth": 377.9, "earn_growth": 6909.6, "rev_q_growth": null, "earn_q_growth": 7133.0, "current_ratio": 2.58, "quick_ratio": 1.99, "debt_equity": 1.11, "total_debt": "$201M", "total_cash": "$5.2B", "fcf": "$11.2B", "div_yield": 0.0, "div_rate": null, "payout_ratio": 0.0, "ex_div_date": null, "high52": 294.2987, "low52": 29.405, "target": 220.45, "ret_1w": 0.47, "ret_1m": -3.43, "ret_3m": -60.11, "ret_6m": -65.85, "ret_ytd": 152.14, "ret_1y": 184.14, "ret_3y": null, "ret_5y": null, "rsi": 42, "beta": null, "sma20_gap": -3.71, "sma50_gap": -19.99, "sma200_gap": -46.54, "atr": 6.75, "vol_weekly": 53.98, "vol_monthly": 114.62, "volume": 24495864, "avg_volume": 96108603, "rel_volume": 0.25, "exchange": "NMS", "inst_pct": null, "insider_pct": 1.08, "short_float": 5.08, "sector": "Technology", "industry": "Computer Hardware", "employees": 11100, "country": "United States", "ipo_date": null, "website": "https://www.sandisk.com", "desc": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and ", "news": [{"title": "마이크론 이사 메리앤 라이트, 지난주 약 400만 달러 규모 주식 매도... 중국 반도체 시한 임박 속 메모리 대기업 주가 일주일간 7% 하락", "link": "https://finance.yahoo.com/markets/stocks/articles/micron-director-maryann-wright-sold-150220649.html", "publisher": "24/7 Wall St.", "date": "", "title_orig": "Micron Director MaryAnn Wright Sold Nearly $4 Million of Stock Last Week. Now the Memory Giant Has Fallen 7% in a Week as a China Chip Deadline Looms"}, {"title": "다음 분기 낸드플래시 가격 8% 하락 전망 속 샌디스크 주가 70% 급락", "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-down-70-flash-143713897.html", "publisher": "24/7 Wall St.", "date": "", "title_orig": "Sandisk Stock Is Down 70% As Flash Prices Could Drop 8% Next Quarter"}, {"title": "샌디스크 주식, 마이크론보다 메모리 가격 하락 리스크 더 커", "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-carries-more-memory-142018599.html", "publisher": "Trefis", "date": "", "title_orig": "Sandisk Stock Carries More Memory-Price Risk Than Micron"}, {"title": "“메모리 할인 판매 중”: 샌디스크 주가 1년간 183% 올랐으나 6월 고점엔 크게 못 미쳐. 매수 타이밍일까?", "link": "https://finance.yahoo.com/markets/stocks/articles/memory-sale-sandisk-183-yet-140845103.html", "publisher": "TIKR", "date": "", "title_orig": "“Memory Is on Sale”: Sandisk Is Up 183% in a Year, Yet Far Below Its June High. Time to Buy?"}, {"title": "다이오즈와 MGM 리조트, 잭스(Zacks)가 선정 오늘의 강세·약세 종목에 꼽혀", "link": "https://finance.yahoo.com/markets/stocks/articles/diodes-mgm-resorts-highlighted-zacks-132100789.html", "publisher": "Zacks", "date": "", "title_orig": "Diodes and MGM Resorts have been highlighted as Zacks Bull and Bear of the Day"}]}];
+var WATCHLIST=[{"ticker": "SNDK", "name": "샌디스크", "market": "US", "price": NaN, "change": NaN, "change_pct": NaN, "currency": "USD", "market_cap": "$97.4B", "ev": "$92.4B", "pe": 5.72, "forward_pe": 2.42, "pb": 5.43, "ps": 3.36, "peg": null, "ev_ebitda": 4.36, "eps": 14.95, "shares_out": "$1.1B", "float_shares": "$1.1B", "revenue": "$29.0B", "net_income": "$19.4B", "op_margin": 72.68, "profit_margin": 67.04, "gross_margin": 79.95, "roe": 141.17, "roa": 68.29, "roic": null, "rev_growth": 377.9, "earn_growth": 6909.6, "rev_q_growth": null, "earn_q_growth": 7133.0, "current_ratio": 2.58, "quick_ratio": 1.99, "debt_equity": 1.11, "total_debt": "$201M", "total_cash": "$5.2B", "fcf": "$11.2B", "div_yield": 0.0, "div_rate": null, "payout_ratio": 0.0, "ex_div_date": null, "high52": 294.2987, "low52": 29.405, "target": 220.45, "ret_1w": NaN, "ret_1m": NaN, "ret_3m": NaN, "ret_6m": NaN, "ret_ytd": NaN, "ret_1y": NaN, "ret_3y": null, "ret_5y": null, "rsi": 41, "beta": null, "sma20_gap": NaN, "sma50_gap": NaN, "sma200_gap": NaN, "atr": NaN, "vol_weekly": 53.96, "vol_monthly": 114.66, "volume": 69100362, "avg_volume": 96114596, "rel_volume": 0.72, "exchange": "NMS", "inst_pct": null, "insider_pct": 1.08, "short_float": 5.08, "sector": "Technology", "industry": "Computer Hardware", "employees": 11100, "country": "United States", "ipo_date": null, "website": "https://www.sandisk.com", "desc": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and ", "news": [{"title": "전략가 경고: 2027년 주식시장의 여러 요인들이 겹치며 '더 큰 혼란' 야기할 것", "link": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html", "publisher": "Yahoo Finance", "date": "", "title_orig": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns"}, {"title": "2026년에 150% 급등한 마이크론, CEO는 \"공급이 수요를 따라잡을 시점을 모르겠다\"고 해... 차익실현을 해야 할까, 추가 매수를 해야 할까?", "link": "https://finance.yahoo.com/markets/stocks/articles/micron-150-2026-ceo-doesn-213643237.html", "publisher": "TIKR", "date": "", "title_orig": "Micron Is Up 150% in 2026, and Its CEO Doesn’t “See When Supply Catches Up.” Take Profits, or Buy More?"}, {"title": "골드만삭스, 한쪽으로는 메모리반도체 주식을 매도하면서 다른 한쪽으로는 마이크론 매수를 추천", "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-cutting-memory-stocks-one-203227432.html", "publisher": "24/7 Wall St.", "date": "", "title_orig": "Goldman Is Cutting Memory Stocks With One Hand and Calling Micron a Buy With the Other"}, {"title": "마벨의 인수 제안 전 3분기에 헤지펀드 보유자 늘어난 루멘텀(LITE)", "link": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html", "publisher": "Insider Monkey", "date": "", "title_orig": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer"}, {"title": "샌디스크(SNDK), 데이터 센터 매출 비중 44%로 확대... 전년 동기의 12%에서 급증", "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-generated-44-sales-194150067.html", "publisher": "Insider Monkey", "date": "", "title_orig": "SanDisk (SNDK) Generated 44% of Sales From Data Centers, Up From 12% a Year Earlier"}]}];
 function _fmt(v,dec,suf){if(v===null||v===undefined)return'N/A';return(dec!==undefined?v.toFixed(dec):v)+(suf||'');}
 function _pctColor(v){
   if(v===null||v===undefined)return'<span style="color:var(--t3)">N/A</span>';
